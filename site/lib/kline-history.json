@@ -1,6 +1,6 @@
 {
   "asOf": "2026-09-29",
-  "checkedAt": "2026-12-07T09:12:10.454Z",
+  "checkedAt": "2026-12-07T16:30:01.802Z",
   "dailyCheckedAt": "2026-09-29T16:22:32.772Z",
   "adjustment": "unadjusted",
   "timezone": "Asia/Taipei",
@@ -10269,8 +10269,8 @@
         }
       ],
       "intradayMeta": {
-        "checkedAt": "2026-12-07T09:12:10.454Z",
-        "fetchedAt": "2026-12-07T09:12:10.716Z",
+        "checkedAt": "2026-12-07T16:30:01.802Z",
+        "fetchedAt": "2026-12-07T16:30:01.940Z",
         "lastCompletedAt": "2026-12-07 13:30",
         "delayMinutes": 20,
         "missingBars": 26,
@@ -30289,32 +30289,32 @@
       },
       "intradayMetaByInterval": {
         "5m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:10.716Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:01.940Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 33,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
         },
         "15m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:10.716Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:01.940Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 31,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
         },
         "30m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:10.716Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:01.940Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 26,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
         },
         "60m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:10.716Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:01.940Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 24,
@@ -40091,8 +40091,8 @@
         }
       ],
       "intradayMeta": {
-        "checkedAt": "2026-12-07T09:12:10.454Z",
-        "fetchedAt": "2026-12-07T09:12:10.899Z",
+        "checkedAt": "2026-12-07T16:30:01.802Z",
+        "fetchedAt": "2026-12-07T16:30:02.117Z",
         "lastCompletedAt": "2026-12-07 13:30",
         "delayMinutes": 20,
         "missingBars": 17,
@@ -55435,32 +55435,32 @@
       },
       "intradayMetaByInterval": {
         "5m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:10.899Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:02.117Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 17,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
         },
         "15m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:10.899Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:02.117Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 17,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
         },
         "30m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:10.899Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:02.117Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 17,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
         },
         "60m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:10.899Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:02.117Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 17,
@@ -65757,8 +65757,8 @@
         }
       ],
       "intradayMeta": {
-        "checkedAt": "2026-12-07T09:12:10.454Z",
-        "fetchedAt": "2026-12-07T09:12:11.028Z",
+        "checkedAt": "2026-12-07T16:30:01.802Z",
+        "fetchedAt": "2026-12-07T16:30:02.222Z",
         "lastCompletedAt": "2026-12-07 13:30",
         "delayMinutes": 20,
         "missingBars": 21,
@@ -85919,32 +85919,32 @@
       },
       "intradayMetaByInterval": {
         "5m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:11.028Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:02.222Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 21,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
         },
         "15m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:11.028Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:02.222Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 21,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
         },
         "30m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:11.028Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:02.222Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 21,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
         },
         "60m": {
-          "checkedAt": "2026-12-07T09:12:10.454Z",
-          "fetchedAt": "2026-12-07T09:12:11.028Z",
+          "checkedAt": "2026-12-07T16:30:01.802Z",
+          "fetchedAt": "2026-12-07T16:30:02.222Z",
           "lastCompletedAt": "2026-12-07 13:30",
           "delayMinutes": 20,
           "missingBars": 21,
