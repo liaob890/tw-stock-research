@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-09T12:08:56.510Z",
-  "fetchedAt": "2026-12-09T12:08:57.355Z",
+  "checkedAt": "2026-12-09T18:34:19.988Z",
+  "fetchedAt": "2026-12-09T18:34:20.852Z",
   "quotes": [
     {
       "id": "2426",
@@ -13,7 +13,7 @@
       "change": 0.7000000000000028,
       "changePct": 1.1200000000000099,
       "volumeLots": 5754,
-      "state": "closed",
+      "state": "awaiting",
       "source": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_2426.tw%7Ctse_3714.tw%7Ctse_2409.tw&json=1&delay=0"
     },
     {
@@ -27,7 +27,7 @@
       "change": -2.0999999999999943,
       "changePct": -2.7237354085603016,
       "volumeLots": 2123,
-      "state": "closed",
+      "state": "awaiting",
       "source": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_2426.tw%7Ctse_3714.tw%7Ctse_2409.tw&json=1&delay=0"
     },
     {
@@ -41,7 +41,7 @@
       "change": -0.8000000000000007,
       "changePct": -3.232323232323231,
       "volumeLots": 84571,
-      "state": "closed",
+      "state": "awaiting",
       "source": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_2426.tw%7Ctse_3714.tw%7Ctse_2409.tw&json=1&delay=0"
     }
   ]
