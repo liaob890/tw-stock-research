@@ -1,0 +1,7 @@
+{
+  "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261218&selectType=ALL&response=json",
+  "fetchedAt": "2026-12-18T06:00:28.834Z",
+  "payload": {
+    "stat": "很抱歉，沒有符合條件的資料"
+  }
+}
