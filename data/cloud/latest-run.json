@@ -1,26 +1,26 @@
 {
   "mode": "intraday",
-  "checkedAt": "2026-12-18T10:52:28.222Z",
+  "checkedAt": "2026-12-21T06:37:33.798Z",
   "status": "published",
   "quotes": [
     {
       "id": "2426",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "time": "13:30:00"
     },
     {
       "id": "3714",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "time": "13:30:00"
     },
     {
       "id": "2409",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "time": "13:30:00"
     }
   ],
   "note": "Only mark published after Pages deployment succeeds. Free official-data checks use fixed rules; unsupported quarterly or company-event interpretation stays pending.",
-  "publishedAt": "2026-12-18T10:52:43.311Z",
+  "publishedAt": "2026-12-21T06:37:50.520Z",
   "url": "https://liaob890.github.io/tw-stock-research/",
-  "workflowRun": "50280031727"
+  "workflowRun": "50744342750"
 }
