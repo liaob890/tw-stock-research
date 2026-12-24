@@ -1,25 +1,12 @@
 {
-  "checkedAt": "2026-12-23T11:55:29.525Z",
-  "asOf": "2026-12-22",
+  "checkedAt": "2026-12-24T06:54:11.937Z",
+  "asOf": "2026-12-23",
   "formula": "融券餘額 ÷ 融資餘額 × 100%",
   "stocks": [
     {
       "id": "2426",
       "name": "鼎元",
       "history": [
-        {
-          "id": "2426",
-          "name": "鼎元",
-          "date": "2026-09-23",
-          "financing": 29405,
-          "financingChange": -280,
-          "short": 1540,
-          "shortChange": -61,
-          "ratioPct": 5.237204557048121,
-          "ratioStatus": "verified",
-          "unit": "張",
-          "source": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20260923&selectType=ALL&response=json"
-        },
         {
           "id": "2426",
           "name": "鼎元",
@@ -786,6 +773,19 @@
           "ratioStatus": "verified",
           "unit": "張",
           "source": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261222&selectType=ALL&response=json"
+        },
+        {
+          "id": "2426",
+          "name": "鼎元",
+          "date": "2026-12-23",
+          "financing": 11669,
+          "financingChange": -43,
+          "short": 90,
+          "shortChange": -6,
+          "ratioPct": 0.7712743165652584,
+          "ratioStatus": "verified",
+          "unit": "張",
+          "source": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261223&selectType=ALL&response=json"
         }
       ]
     },
@@ -793,19 +793,6 @@
       "id": "3714",
       "name": "富采",
       "history": [
-        {
-          "id": "3714",
-          "name": "富采",
-          "date": "2026-09-23",
-          "financing": 24766,
-          "financingChange": -645,
-          "short": 397,
-          "shortChange": -275,
-          "ratioPct": 1.6030041185496244,
-          "ratioStatus": "verified",
-          "unit": "張",
-          "source": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20260923&selectType=ALL&response=json"
-        },
         {
           "id": "3714",
           "name": "富采",
@@ -1572,6 +1559,19 @@
           "ratioStatus": "verified",
           "unit": "張",
           "source": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261222&selectType=ALL&response=json"
+        },
+        {
+          "id": "3714",
+          "name": "富采",
+          "date": "2026-12-23",
+          "financing": 9461,
+          "financingChange": 32,
+          "short": 29,
+          "shortChange": -2,
+          "ratioPct": 0.3065215093541909,
+          "ratioStatus": "verified",
+          "unit": "張",
+          "source": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261223&selectType=ALL&response=json"
         }
       ]
     },
@@ -1579,19 +1579,6 @@
       "id": "2409",
       "name": "友達",
       "history": [
-        {
-          "id": "2409",
-          "name": "友達",
-          "date": "2026-09-23",
-          "financing": 303438,
-          "financingChange": 29479,
-          "short": 15151,
-          "shortChange": -8402,
-          "ratioPct": 4.993112266756306,
-          "ratioStatus": "verified",
-          "unit": "張",
-          "source": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20260923&selectType=ALL&response=json"
-        },
         {
           "id": "2409",
           "name": "友達",
@@ -2358,6 +2345,19 @@
           "ratioStatus": "verified",
           "unit": "張",
           "source": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261222&selectType=ALL&response=json"
+        },
+        {
+          "id": "2409",
+          "name": "友達",
+          "date": "2026-12-23",
+          "financing": 217902,
+          "financingChange": 540,
+          "short": 14883,
+          "shortChange": 815,
+          "ratioPct": 6.830134647685656,
+          "ratioStatus": "verified",
+          "unit": "張",
+          "source": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261223&selectType=ALL&response=json"
         }
       ]
     }

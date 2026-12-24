@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-24T06:54:11.937Z",
+  "fetchedAt": "2026-12-24T06:54:13.529Z",
+  "quotes": [
+    {
+      "id": "2426",
+      "name": "鼎元",
+      "tradingDate": "2026-12-24",
+      "time": "13:30:00",
+      "timestamp": "2026-12-24T13:30:00+08:00",
+      "last": 52.8,
+      "previousClose": 54.2,
+      "change": -1.4000000000000057,
+      "changePct": -2.583025830258312,
+      "volumeLots": 6149,
+      "state": "closed",
+      "source": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_2426.tw%7Ctse_3714.tw%7Ctse_2409.tw&json=1&delay=0"
+    },
+    {
+      "id": "3714",
+      "name": "富采",
+      "tradingDate": "2026-12-24",
+      "time": "13:30:00",
+      "timestamp": "2026-12-24T13:30:00+08:00",
+      "last": 69.8,
+      "previousClose": 71.3,
+      "change": -1.5,
+      "changePct": -2.103786816269282,
+      "volumeLots": 1331,
+      "state": "closed",
+      "source": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_2426.tw%7Ctse_3714.tw%7Ctse_2409.tw&json=1&delay=0"
+    },
+    {
+      "id": "2409",
+      "name": "友達",
+      "tradingDate": "2026-12-24",
+      "time": "13:30:00",
+      "timestamp": "2026-12-24T13:30:00+08:00",
+      "last": 21.2,
+      "previousClose": 21.5,
+      "change": -0.3000000000000007,
+      "changePct": -1.3953488372093092,
+      "volumeLots": 78049,
+      "state": "closed",
+      "source": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_2426.tw%7Ctse_3714.tw%7Ctse_2409.tw&json=1&delay=0"
+    }
+  ]
+}
