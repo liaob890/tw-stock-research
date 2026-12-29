@@ -1,6 +1,6 @@
 {
   "mode": "intraday",
-  "checkedAt": "2026-12-29T07:48:33.546Z",
+  "checkedAt": "2026-12-29T13:12:20.361Z",
   "status": "published",
   "quotes": [
     {
@@ -20,7 +20,7 @@
     }
   ],
   "note": "Only mark published after Pages deployment succeeds. Free official-data checks use fixed rules; unsupported quarterly or company-event interpretation stays pending.",
-  "publishedAt": "2026-12-29T07:48:50.675Z",
+  "publishedAt": "2026-12-29T13:12:39.896Z",
   "url": "https://liaob890.github.io/tw-stock-research/",
-  "workflowRun": "52475830096"
+  "workflowRun": "52527896715"
 }
