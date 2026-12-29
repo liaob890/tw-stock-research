@@ -1,6 +1,6 @@
 {
   "asOf": "2026-09-29",
-  "checkedAt": "2026-12-28T13:47:10.215Z",
+  "checkedAt": "2026-12-29T07:48:33.156Z",
   "dailyCheckedAt": "2026-09-29T16:22:32.772Z",
   "adjustment": "unadjusted",
   "timezone": "Asia/Taipei",
@@ -8242,7 +8242,7 @@
           "high": 68,
           "low": 65.5,
           "close": 67.5999984741211,
-          "volumeShares": 2649984
+          "volumeShares": 4247984
         },
         {
           "date": "2026-12-01 09:30",
@@ -8551,7 +8551,7 @@
           "high": 71.69999694824219,
           "low": 68.4000015258789,
           "close": 71.0999984741211,
-          "volumeShares": 2378036
+          "volumeShares": 3162036
         },
         {
           "date": "2026-12-04 09:30",
@@ -8654,7 +8654,7 @@
           "high": 64.5,
           "low": 60.5,
           "close": 60.5,
-          "volumeShares": 1736602
+          "volumeShares": 1740602
         },
         {
           "date": "2026-12-07 09:30",
@@ -8757,7 +8757,7 @@
           "high": 62.099998474121094,
           "low": 59,
           "close": 61.70000076293945,
-          "volumeShares": 1435622
+          "volumeShares": 1022268
         },
         {
           "date": "2026-12-08 09:30",
@@ -8963,7 +8963,7 @@
           "high": 66.80000305175781,
           "low": 65.4000015258789,
           "close": 66,
-          "volumeShares": 1538412
+          "volumeShares": 1068844
         },
         {
           "date": "2026-12-10 09:30",
@@ -9062,7 +9062,7 @@
           "to": "2026-12-11 09:30",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
           "missing": false,
-          "open": 60.900001525878906,
+          "open": 61,
           "high": 61.79999923706055,
           "low": 59.599998474121094,
           "close": 59.70000076293945,
@@ -9581,7 +9581,7 @@
           "high": 64.5,
           "low": 60.5,
           "close": 61.29999923706055,
-          "volumeShares": 1905100
+          "volumeShares": 1269731
         },
         {
           "date": "2026-12-18 09:30",
@@ -9787,7 +9787,7 @@
           "high": 60.79999923706055,
           "low": 58.5,
           "close": 60.70000076293945,
-          "volumeShares": 487447
+          "volumeShares": 761832
         },
         {
           "date": "2026-12-22 09:30",
@@ -10188,14 +10188,117 @@
           "to": "2026-12-28 13:30",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
           "missing": true
+        },
+        {
+          "date": "2026-12-29 09:00",
+          "from": "2026-12-29 09:00",
+          "to": "2026-12-29 09:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 54,
+          "high": 56.70000076293945,
+          "low": 54,
+          "close": 56.400001525878906,
+          "volumeShares": 1299500
+        },
+        {
+          "date": "2026-12-29 09:30",
+          "from": "2026-12-29 09:30",
+          "to": "2026-12-29 10:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 56.400001525878906,
+          "high": 57.599998474121094,
+          "low": 56.20000076293945,
+          "close": 57.099998474121094,
+          "volumeShares": 1141211
+        },
+        {
+          "date": "2026-12-29 10:00",
+          "from": "2026-12-29 10:00",
+          "to": "2026-12-29 10:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 57.099998474121094,
+          "high": 57.099998474121094,
+          "low": 56.29999923706055,
+          "close": 57.099998474121094,
+          "volumeShares": 371880
+        },
+        {
+          "date": "2026-12-29 10:30",
+          "from": "2026-12-29 10:30",
+          "to": "2026-12-29 11:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 57.099998474121094,
+          "high": 57.70000076293945,
+          "low": 56.900001525878906,
+          "close": 57.70000076293945,
+          "volumeShares": 1562925
+        },
+        {
+          "date": "2026-12-29 11:00",
+          "from": "2026-12-29 11:00",
+          "to": "2026-12-29 11:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 57.70000076293945,
+          "high": 57.70000076293945,
+          "low": 57.70000076293945,
+          "close": 57.70000076293945,
+          "volumeShares": 80921
+        },
+        {
+          "date": "2026-12-29 11:30",
+          "from": "2026-12-29 11:30",
+          "to": "2026-12-29 12:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 57.70000076293945,
+          "high": 57.70000076293945,
+          "low": 57.5,
+          "close": 57.70000076293945,
+          "volumeShares": 258011
+        },
+        {
+          "date": "2026-12-29 12:00",
+          "from": "2026-12-29 12:00",
+          "to": "2026-12-29 12:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 57.70000076293945,
+          "high": 57.70000076293945,
+          "low": 57.400001525878906,
+          "close": 57.70000076293945,
+          "volumeShares": 54540
+        },
+        {
+          "date": "2026-12-29 12:30",
+          "from": "2026-12-29 12:30",
+          "to": "2026-12-29 13:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 57.70000076293945,
+          "high": 57.70000076293945,
+          "low": 57.70000076293945,
+          "close": 57.70000076293945,
+          "volumeShares": 34960
+        },
+        {
+          "date": "2026-12-29 13:00",
+          "from": "2026-12-29 13:00",
+          "to": "2026-12-29 13:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+          "missing": true
         }
       ],
       "intradayMeta": {
-        "checkedAt": "2026-12-28T13:47:10.215Z",
-        "fetchedAt": "2026-12-28T13:47:10.351Z",
-        "lastCompletedAt": "2026-12-28 13:30",
+        "checkedAt": "2026-12-29T07:48:33.156Z",
+        "fetchedAt": "2026-12-29T07:48:33.257Z",
+        "lastCompletedAt": "2026-12-29 13:30",
         "delayMinutes": 20,
-        "missingBars": 20,
+        "missingBars": 21,
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
       },
       "intradayByInterval": {
@@ -10798,7 +10901,7 @@
             "high": 67,
             "low": 65.5,
             "close": 66.4000015258789,
-            "volumeShares": 0,
+            "volumeShares": 1598000,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -11105,8 +11208,8 @@
             "open": 69.4000015258789,
             "high": 69.5,
             "low": 69,
-            "close": 69.30000305175781,
-            "volumeShares": 124678,
+            "close": 69.5,
+            "volumeShares": 137678,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -11117,7 +11220,7 @@
             "high": 69.4000015258789,
             "low": 68.9000015258789,
             "close": 68.9000015258789,
-            "volumeShares": 122661,
+            "volumeShares": 109661,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -12568,7 +12671,7 @@
             "high": 71.5,
             "low": 69.19999694824219,
             "close": 69.30000305175781,
-            "volumeShares": 0,
+            "volumeShares": 784000,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -13169,7 +13272,7 @@
             "high": 62.099998474121094,
             "low": 60.5,
             "close": 60.70000076293945,
-            "volumeShares": 759338,
+            "volumeShares": 763338,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -13748,7 +13851,7 @@
             "high": 60.5,
             "low": 59,
             "close": 60,
-            "volumeShares": 413354,
+            "volumeShares": 0,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -14217,7 +14320,7 @@
             "date": "2026-12-08 12:35",
             "from": "2026-12-08 12:35",
             "to": "2026-12-08 12:40",
-            "open": 62.5,
+            "open": 62.400001525878906,
             "high": 62.5,
             "low": 62.29999923706055,
             "close": 62.29999923706055,
@@ -14576,7 +14679,7 @@
             "date": "2026-12-09 10:50",
             "from": "2026-12-09 10:50",
             "to": "2026-12-09 10:55",
-            "open": 63.29999923706055,
+            "open": 63.400001525878906,
             "high": 63.400001525878906,
             "low": 62.79999923706055,
             "close": 63,
@@ -14928,7 +15031,7 @@
             "high": 66.30000305175781,
             "low": 65.4000015258789,
             "close": 65.80000305175781,
-            "volumeShares": 469568,
+            "volumeShares": 0,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -15463,7 +15566,7 @@
             "date": "2026-12-10 13:05",
             "from": "2026-12-10 13:05",
             "to": "2026-12-10 13:10",
-            "open": 65.69999694824219,
+            "open": 65.5999984741211,
             "high": 65.9000015258789,
             "low": 65.5999984741211,
             "close": 65.80000305175781,
@@ -15514,7 +15617,7 @@
             "date": "2026-12-11 09:00",
             "from": "2026-12-11 09:00",
             "to": "2026-12-11 09:05",
-            "open": 60.900001525878906,
+            "open": 61,
             "high": 61.79999923706055,
             "low": 59.599998474121094,
             "close": 59.900001525878906,
@@ -17530,7 +17633,7 @@
             "high": 55,
             "low": 54.29999923706055,
             "close": 55,
-            "volumeShares": 90900,
+            "volumeShares": 110900,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -17541,7 +17644,7 @@
             "high": 55,
             "low": 54.70000076293945,
             "close": 54.70000076293945,
-            "volumeShares": 78308,
+            "volumeShares": 58308,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -17929,9 +18032,9 @@
             "date": "2026-12-17 09:25",
             "from": "2026-12-17 09:25",
             "to": "2026-12-17 09:30",
-            "open": 60.20000076293945,
+            "open": 59.599998474121094,
             "high": 60.20000076293945,
-            "low": 59.900001525878906,
+            "low": 59.599998474121094,
             "close": 59.900001525878906,
             "volumeShares": 184053,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
@@ -18468,7 +18571,7 @@
             "high": 64.5,
             "low": 62.29999923706055,
             "close": 62.5,
-            "volumeShares": 635369,
+            "volumeShares": 0,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -18486,7 +18589,7 @@
             "date": "2026-12-18 09:10",
             "from": "2026-12-18 09:10",
             "to": "2026-12-18 09:15",
-            "open": 61.900001525878906,
+            "open": 61.79999923706055,
             "high": 61.900001525878906,
             "low": 61.099998474121094,
             "close": 61.29999923706055,
@@ -18501,7 +18604,7 @@
             "high": 61.900001525878906,
             "low": 61.099998474121094,
             "close": 61.5,
-            "volumeShares": 191502,
+            "volumeShares": 192502,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -18512,7 +18615,7 @@
             "high": 61.599998474121094,
             "low": 60.599998474121094,
             "close": 60.599998474121094,
-            "volumeShares": 201785,
+            "volumeShares": 200785,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -19135,7 +19238,7 @@
             "high": 60.20000076293945,
             "low": 59.900001525878906,
             "close": 60,
-            "volumeShares": 64311,
+            "volumeShares": 65311,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -19146,7 +19249,7 @@
             "high": 60.79999923706055,
             "low": 60.20000076293945,
             "close": 60.599998474121094,
-            "volumeShares": 87388,
+            "volumeShares": 86388,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -19388,7 +19491,7 @@
             "high": 60.5,
             "low": 60.400001525878906,
             "close": 60.400001525878906,
-            "volumeShares": 4000,
+            "volumeShares": 5000,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -19399,7 +19502,7 @@
             "high": 60.5,
             "low": 60.5,
             "close": 60.5,
-            "volumeShares": 9001,
+            "volumeShares": 8001,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -19648,7 +19751,7 @@
             "high": 59.400001525878906,
             "low": 58.5,
             "close": 58.599998474121094,
-            "volumeShares": 0,
+            "volumeShares": 274385,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -20337,7 +20440,7 @@
             "high": 56.79999923706055,
             "low": 56,
             "close": 56.099998474121094,
-            "volumeShares": 104818,
+            "volumeShares": 106818,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -20348,7 +20451,7 @@
             "high": 56.5,
             "low": 56,
             "close": 56.099998474121094,
-            "volumeShares": 103163,
+            "volumeShares": 101163,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           },
           {
@@ -21999,6 +22102,596 @@
             "to": "2026-12-28 13:30",
             "missing": true,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 09:05",
+            "open": 54,
+            "high": 55.70000076293945,
+            "low": 54,
+            "close": 55.20000076293945,
+            "volumeShares": 0,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:05",
+            "from": "2026-12-29 09:05",
+            "to": "2026-12-29 09:10",
+            "open": 55.29999923706055,
+            "high": 55.70000076293945,
+            "low": 55.20000076293945,
+            "close": 55.599998474121094,
+            "volumeShares": 314829,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:10",
+            "from": "2026-12-29 09:10",
+            "to": "2026-12-29 09:15",
+            "open": 55.70000076293945,
+            "high": 56.20000076293945,
+            "low": 55.599998474121094,
+            "close": 56,
+            "volumeShares": 349015,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:15",
+            "from": "2026-12-29 09:15",
+            "to": "2026-12-29 09:20",
+            "open": 55.900001525878906,
+            "high": 56.400001525878906,
+            "low": 55.79999923706055,
+            "close": 55.900001525878906,
+            "volumeShares": 246829,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:20",
+            "from": "2026-12-29 09:20",
+            "to": "2026-12-29 09:25",
+            "open": 55.79999923706055,
+            "high": 56.20000076293945,
+            "low": 55.5,
+            "close": 56.20000076293945,
+            "volumeShares": 100435,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:25",
+            "from": "2026-12-29 09:25",
+            "to": "2026-12-29 09:30",
+            "open": 56.099998474121094,
+            "high": 56.70000076293945,
+            "low": 56.099998474121094,
+            "close": 56.400001525878906,
+            "volumeShares": 288392,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:30",
+            "from": "2026-12-29 09:30",
+            "to": "2026-12-29 09:35",
+            "open": 56.400001525878906,
+            "high": 56.599998474121094,
+            "low": 56.20000076293945,
+            "close": 56.5,
+            "volumeShares": 130818,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:35",
+            "from": "2026-12-29 09:35",
+            "to": "2026-12-29 09:40",
+            "open": 56.5,
+            "high": 56.70000076293945,
+            "low": 56.29999923706055,
+            "close": 56.5,
+            "volumeShares": 118334,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:40",
+            "from": "2026-12-29 09:40",
+            "to": "2026-12-29 09:45",
+            "open": 56.5,
+            "high": 56.900001525878906,
+            "low": 56.29999923706055,
+            "close": 56.70000076293945,
+            "volumeShares": 224902,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:45",
+            "from": "2026-12-29 09:45",
+            "to": "2026-12-29 09:50",
+            "open": 56.70000076293945,
+            "high": 57.099998474121094,
+            "low": 56.599998474121094,
+            "close": 56.900001525878906,
+            "volumeShares": 189406,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:50",
+            "from": "2026-12-29 09:50",
+            "to": "2026-12-29 09:55",
+            "open": 57,
+            "high": 57.599998474121094,
+            "low": 57,
+            "close": 57.20000076293945,
+            "volumeShares": 386566,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:55",
+            "from": "2026-12-29 09:55",
+            "to": "2026-12-29 10:00",
+            "open": 57.099998474121094,
+            "high": 57.29999923706055,
+            "low": 57,
+            "close": 57.099998474121094,
+            "volumeShares": 91185,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 10:05",
+            "open": 57.099998474121094,
+            "high": 57.099998474121094,
+            "low": 56.70000076293945,
+            "close": 56.900001525878906,
+            "volumeShares": 132198,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:05",
+            "from": "2026-12-29 10:05",
+            "to": "2026-12-29 10:10",
+            "open": 56.900001525878906,
+            "high": 56.900001525878906,
+            "low": 56.599998474121094,
+            "close": 56.70000076293945,
+            "volumeShares": 55254,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:10",
+            "from": "2026-12-29 10:10",
+            "to": "2026-12-29 10:15",
+            "open": 56.599998474121094,
+            "high": 56.79999923706055,
+            "low": 56.29999923706055,
+            "close": 56.5,
+            "volumeShares": 79015,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:15",
+            "from": "2026-12-29 10:15",
+            "to": "2026-12-29 10:20",
+            "open": 56.5,
+            "high": 56.79999923706055,
+            "low": 56.5,
+            "close": 56.79999923706055,
+            "volumeShares": 33060,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:20",
+            "from": "2026-12-29 10:20",
+            "to": "2026-12-29 10:25",
+            "open": 56.70000076293945,
+            "high": 57,
+            "low": 56.70000076293945,
+            "close": 56.79999923706055,
+            "volumeShares": 19079,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:25",
+            "from": "2026-12-29 10:25",
+            "to": "2026-12-29 10:30",
+            "open": 56.79999923706055,
+            "high": 57.099998474121094,
+            "low": 56.79999923706055,
+            "close": 57.099998474121094,
+            "volumeShares": 53274,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:30",
+            "from": "2026-12-29 10:30",
+            "to": "2026-12-29 10:35",
+            "open": 57.099998474121094,
+            "high": 57.29999923706055,
+            "low": 57,
+            "close": 57.099998474121094,
+            "volumeShares": 47021,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:35",
+            "from": "2026-12-29 10:35",
+            "to": "2026-12-29 10:40",
+            "open": 57,
+            "high": 57.29999923706055,
+            "low": 56.900001525878906,
+            "close": 57.29999923706055,
+            "volumeShares": 82961,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:40",
+            "from": "2026-12-29 10:40",
+            "to": "2026-12-29 10:45",
+            "open": 57.20000076293945,
+            "high": 57.599998474121094,
+            "low": 57.20000076293945,
+            "close": 57.599998474121094,
+            "volumeShares": 125403,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:45",
+            "from": "2026-12-29 10:45",
+            "to": "2026-12-29 10:50",
+            "open": 57.599998474121094,
+            "high": 57.599998474121094,
+            "low": 57.5,
+            "close": 57.599998474121094,
+            "volumeShares": 62586,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:50",
+            "from": "2026-12-29 10:50",
+            "to": "2026-12-29 10:55",
+            "open": 57.5,
+            "high": 57.70000076293945,
+            "low": 57.5,
+            "close": 57.70000076293945,
+            "volumeShares": 917809,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:55",
+            "from": "2026-12-29 10:55",
+            "to": "2026-12-29 11:00",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.599998474121094,
+            "close": 57.70000076293945,
+            "volumeShares": 327145,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 11:05",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 22610,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:05",
+            "from": "2026-12-29 11:05",
+            "to": "2026-12-29 11:10",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 15330,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:10",
+            "from": "2026-12-29 11:10",
+            "to": "2026-12-29 11:15",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 14070,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:15",
+            "from": "2026-12-29 11:15",
+            "to": "2026-12-29 11:20",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 9150,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:20",
+            "from": "2026-12-29 11:20",
+            "to": "2026-12-29 11:25",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 6000,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:25",
+            "from": "2026-12-29 11:25",
+            "to": "2026-12-29 11:30",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 13761,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:30",
+            "from": "2026-12-29 11:30",
+            "to": "2026-12-29 11:35",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 18120,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:35",
+            "from": "2026-12-29 11:35",
+            "to": "2026-12-29 11:40",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 24070,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:40",
+            "from": "2026-12-29 11:40",
+            "to": "2026-12-29 11:45",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 2030,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:45",
+            "from": "2026-12-29 11:45",
+            "to": "2026-12-29 11:50",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 13105,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:50",
+            "from": "2026-12-29 11:50",
+            "to": "2026-12-29 11:55",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 8303,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:55",
+            "from": "2026-12-29 11:55",
+            "to": "2026-12-29 12:00",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.5,
+            "close": 57.70000076293945,
+            "volumeShares": 192383,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 12:05",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.400001525878906,
+            "close": 57.70000076293945,
+            "volumeShares": 40578,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:05",
+            "from": "2026-12-29 12:05",
+            "to": "2026-12-29 12:10",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 5060,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:10",
+            "from": "2026-12-29 12:10",
+            "to": "2026-12-29 12:15",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 2033,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:15",
+            "from": "2026-12-29 12:15",
+            "to": "2026-12-29 12:20",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 1200,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:20",
+            "from": "2026-12-29 12:20",
+            "to": "2026-12-29 12:25",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 2099,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:25",
+            "from": "2026-12-29 12:25",
+            "to": "2026-12-29 12:30",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 3570,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:30",
+            "from": "2026-12-29 12:30",
+            "to": "2026-12-29 12:35",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 3035,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:35",
+            "from": "2026-12-29 12:35",
+            "to": "2026-12-29 12:40",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 3386,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:40",
+            "from": "2026-12-29 12:40",
+            "to": "2026-12-29 12:45",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 11178,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:45",
+            "from": "2026-12-29 12:45",
+            "to": "2026-12-29 12:50",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 8345,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:50",
+            "from": "2026-12-29 12:50",
+            "to": "2026-12-29 12:55",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 1000,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:55",
+            "from": "2026-12-29 12:55",
+            "to": "2026-12-29 13:00",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 8016,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:05",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 17001,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:05",
+            "from": "2026-12-29 13:05",
+            "to": "2026-12-29 13:10",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 1294,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:10",
+            "from": "2026-12-29 13:10",
+            "to": "2026-12-29 13:15",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 4231,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:15",
+            "from": "2026-12-29 13:15",
+            "to": "2026-12-29 13:20",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 16484,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:20",
+            "from": "2026-12-29 13:20",
+            "to": "2026-12-29 13:25",
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 6298,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:25",
+            "from": "2026-12-29 13:25",
+            "to": "2026-12-29 13:30",
+            "missing": true,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
           }
         ],
         "15m": [
@@ -22223,7 +22916,7 @@
             "high": 67,
             "low": 65.5,
             "close": 66.5,
-            "volumeShares": 993875
+            "volumeShares": 2591875
           },
           {
             "date": "2026-12-01 09:15",
@@ -22856,7 +23549,7 @@
             "high": 71.5,
             "low": 68.5999984741211,
             "close": 68.80000305175781,
-            "volumeShares": 786234
+            "volumeShares": 1570234
           },
           {
             "date": "2026-12-04 09:15",
@@ -23067,7 +23760,7 @@
             "high": 64.5,
             "low": 60.5,
             "close": 60.599998474121094,
-            "volumeShares": 1305117
+            "volumeShares": 1309117
           },
           {
             "date": "2026-12-07 09:15",
@@ -23278,7 +23971,7 @@
             "high": 61.400001525878906,
             "low": 59,
             "close": 61.20000076293945,
-            "volumeShares": 927894
+            "volumeShares": 514540
           },
           {
             "date": "2026-12-08 09:15",
@@ -23700,7 +24393,7 @@
             "high": 66.80000305175781,
             "low": 65.4000015258789,
             "close": 66.0999984741211,
-            "volumeShares": 1108990
+            "volumeShares": 639422
           },
           {
             "date": "2026-12-10 09:15",
@@ -23907,7 +24600,7 @@
             "to": "2026-12-11 09:15",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 60.900001525878906,
+            "open": 61,
             "high": 61.79999923706055,
             "low": 59.599998474121094,
             "close": 60.099998474121094,
@@ -24966,7 +25659,7 @@
             "high": 64.5,
             "low": 61.099998474121094,
             "close": 61.29999923706055,
-            "volumeShares": 1314566
+            "volumeShares": 679197
           },
           {
             "date": "2026-12-18 09:15",
@@ -25388,7 +26081,7 @@
             "high": 60,
             "low": 58.5,
             "close": 59.900001525878906,
-            "volumeShares": 221728
+            "volumeShares": 496113
           },
           {
             "date": "2026-12-22 09:15",
@@ -26221,6 +26914,217 @@
             "to": "2026-12-28 13:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
             "missing": true
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 09:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 54,
+            "high": 56.20000076293945,
+            "low": 54,
+            "close": 56,
+            "volumeShares": 663844
+          },
+          {
+            "date": "2026-12-29 09:15",
+            "from": "2026-12-29 09:15",
+            "to": "2026-12-29 09:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 55.900001525878906,
+            "high": 56.70000076293945,
+            "low": 55.5,
+            "close": 56.400001525878906,
+            "volumeShares": 635656
+          },
+          {
+            "date": "2026-12-29 09:30",
+            "from": "2026-12-29 09:30",
+            "to": "2026-12-29 09:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 56.400001525878906,
+            "high": 56.900001525878906,
+            "low": 56.20000076293945,
+            "close": 56.70000076293945,
+            "volumeShares": 474054
+          },
+          {
+            "date": "2026-12-29 09:45",
+            "from": "2026-12-29 09:45",
+            "to": "2026-12-29 10:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 56.70000076293945,
+            "high": 57.599998474121094,
+            "low": 56.599998474121094,
+            "close": 57.099998474121094,
+            "volumeShares": 667157
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 10:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.099998474121094,
+            "high": 57.099998474121094,
+            "low": 56.29999923706055,
+            "close": 56.5,
+            "volumeShares": 266467
+          },
+          {
+            "date": "2026-12-29 10:15",
+            "from": "2026-12-29 10:15",
+            "to": "2026-12-29 10:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 56.5,
+            "high": 57.099998474121094,
+            "low": 56.5,
+            "close": 57.099998474121094,
+            "volumeShares": 105413
+          },
+          {
+            "date": "2026-12-29 10:30",
+            "from": "2026-12-29 10:30",
+            "to": "2026-12-29 10:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.099998474121094,
+            "high": 57.599998474121094,
+            "low": 56.900001525878906,
+            "close": 57.599998474121094,
+            "volumeShares": 255385
+          },
+          {
+            "date": "2026-12-29 10:45",
+            "from": "2026-12-29 10:45",
+            "to": "2026-12-29 11:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.599998474121094,
+            "high": 57.70000076293945,
+            "low": 57.5,
+            "close": 57.70000076293945,
+            "volumeShares": 1307540
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 11:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 52010
+          },
+          {
+            "date": "2026-12-29 11:15",
+            "from": "2026-12-29 11:15",
+            "to": "2026-12-29 11:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 28911
+          },
+          {
+            "date": "2026-12-29 11:30",
+            "from": "2026-12-29 11:30",
+            "to": "2026-12-29 11:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 44220
+          },
+          {
+            "date": "2026-12-29 11:45",
+            "from": "2026-12-29 11:45",
+            "to": "2026-12-29 12:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.5,
+            "close": 57.70000076293945,
+            "volumeShares": 213791
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 12:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.400001525878906,
+            "close": 57.70000076293945,
+            "volumeShares": 47671
+          },
+          {
+            "date": "2026-12-29 12:15",
+            "from": "2026-12-29 12:15",
+            "to": "2026-12-29 12:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 6869
+          },
+          {
+            "date": "2026-12-29 12:30",
+            "from": "2026-12-29 12:30",
+            "to": "2026-12-29 12:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 17599
+          },
+          {
+            "date": "2026-12-29 12:45",
+            "from": "2026-12-29 12:45",
+            "to": "2026-12-29 13:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 17361
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 22526
+          },
+          {
+            "date": "2026-12-29 13:15",
+            "from": "2026-12-29 13:15",
+            "to": "2026-12-29 13:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": true
           }
         ],
         "30m": [
@@ -26337,7 +27241,7 @@
             "high": 68,
             "low": 65.5,
             "close": 67.5999984741211,
-            "volumeShares": 2649984
+            "volumeShares": 4247984
           },
           {
             "date": "2026-12-01 09:30",
@@ -26646,7 +27550,7 @@
             "high": 71.69999694824219,
             "low": 68.4000015258789,
             "close": 71.0999984741211,
-            "volumeShares": 2378036
+            "volumeShares": 3162036
           },
           {
             "date": "2026-12-04 09:30",
@@ -26749,7 +27653,7 @@
             "high": 64.5,
             "low": 60.5,
             "close": 60.5,
-            "volumeShares": 1736602
+            "volumeShares": 1740602
           },
           {
             "date": "2026-12-07 09:30",
@@ -26852,7 +27756,7 @@
             "high": 62.099998474121094,
             "low": 59,
             "close": 61.70000076293945,
-            "volumeShares": 1435622
+            "volumeShares": 1022268
           },
           {
             "date": "2026-12-08 09:30",
@@ -27058,7 +27962,7 @@
             "high": 66.80000305175781,
             "low": 65.4000015258789,
             "close": 66,
-            "volumeShares": 1538412
+            "volumeShares": 1068844
           },
           {
             "date": "2026-12-10 09:30",
@@ -27157,7 +28061,7 @@
             "to": "2026-12-11 09:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 60.900001525878906,
+            "open": 61,
             "high": 61.79999923706055,
             "low": 59.599998474121094,
             "close": 59.70000076293945,
@@ -27676,7 +28580,7 @@
             "high": 64.5,
             "low": 60.5,
             "close": 61.29999923706055,
-            "volumeShares": 1905100
+            "volumeShares": 1269731
           },
           {
             "date": "2026-12-18 09:30",
@@ -27882,7 +28786,7 @@
             "high": 60.79999923706055,
             "low": 58.5,
             "close": 60.70000076293945,
-            "volumeShares": 487447
+            "volumeShares": 761832
           },
           {
             "date": "2026-12-22 09:30",
@@ -28283,6 +29187,109 @@
             "to": "2026-12-28 13:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
             "missing": true
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 09:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 54,
+            "high": 56.70000076293945,
+            "low": 54,
+            "close": 56.400001525878906,
+            "volumeShares": 1299500
+          },
+          {
+            "date": "2026-12-29 09:30",
+            "from": "2026-12-29 09:30",
+            "to": "2026-12-29 10:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 56.400001525878906,
+            "high": 57.599998474121094,
+            "low": 56.20000076293945,
+            "close": 57.099998474121094,
+            "volumeShares": 1141211
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 10:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.099998474121094,
+            "high": 57.099998474121094,
+            "low": 56.29999923706055,
+            "close": 57.099998474121094,
+            "volumeShares": 371880
+          },
+          {
+            "date": "2026-12-29 10:30",
+            "from": "2026-12-29 10:30",
+            "to": "2026-12-29 11:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.099998474121094,
+            "high": 57.70000076293945,
+            "low": 56.900001525878906,
+            "close": 57.70000076293945,
+            "volumeShares": 1562925
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 11:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 80921
+          },
+          {
+            "date": "2026-12-29 11:30",
+            "from": "2026-12-29 11:30",
+            "to": "2026-12-29 12:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.5,
+            "close": 57.70000076293945,
+            "volumeShares": 258011
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 12:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.400001525878906,
+            "close": 57.70000076293945,
+            "volumeShares": 54540
+          },
+          {
+            "date": "2026-12-29 12:30",
+            "from": "2026-12-29 12:30",
+            "to": "2026-12-29 13:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.70000076293945,
+            "close": 57.70000076293945,
+            "volumeShares": 34960
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": true
           }
         ],
         "60m": [
@@ -28351,7 +29358,7 @@
             "high": 68.19999694824219,
             "low": 65.5,
             "close": 67.9000015258789,
-            "volumeShares": 4333873
+            "volumeShares": 5931873
           },
           {
             "date": "2026-12-01 10:00",
@@ -28516,7 +29523,7 @@
             "high": 71.69999694824219,
             "low": 68.4000015258789,
             "close": 70.9000015258789,
-            "volumeShares": 4271333
+            "volumeShares": 5055333
           },
           {
             "date": "2026-12-04 10:00",
@@ -28571,7 +29578,7 @@
             "high": 64.5,
             "low": 60.5,
             "close": 61.5,
-            "volumeShares": 2376074
+            "volumeShares": 2380074
           },
           {
             "date": "2026-12-07 10:00",
@@ -28626,7 +29633,7 @@
             "high": 62.400001525878906,
             "low": 59,
             "close": 62.400001525878906,
-            "volumeShares": 2013614
+            "volumeShares": 1600260
           },
           {
             "date": "2026-12-08 10:00",
@@ -28736,7 +29743,7 @@
             "high": 66.80000305175781,
             "low": 64.80000305175781,
             "close": 65.9000015258789,
-            "volumeShares": 2534114
+            "volumeShares": 2064546
           },
           {
             "date": "2026-12-10 10:00",
@@ -28787,7 +29794,7 @@
             "to": "2026-12-11 10:00",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 60.900001525878906,
+            "open": 61,
             "high": 61.79999923706055,
             "low": 59.099998474121094,
             "close": 59.29999923706055,
@@ -29066,7 +30073,7 @@
             "high": 64.5,
             "low": 60.5,
             "close": 61.900001525878906,
-            "volumeShares": 2385928
+            "volumeShares": 1750559
           },
           {
             "date": "2026-12-18 10:00",
@@ -29176,7 +30183,7 @@
             "high": 61,
             "low": 58.5,
             "close": 60.599998474121094,
-            "volumeShares": 852863
+            "volumeShares": 1127248
           },
           {
             "date": "2026-12-22 10:00",
@@ -29385,40 +30392,95 @@
             "to": "2026-12-28 13:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
             "missing": true
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 10:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 54,
+            "high": 57.599998474121094,
+            "low": 54,
+            "close": 57.099998474121094,
+            "volumeShares": 2440711
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 11:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.099998474121094,
+            "high": 57.70000076293945,
+            "low": 56.29999923706055,
+            "close": 57.70000076293945,
+            "volumeShares": 1934805
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 12:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.5,
+            "close": 57.70000076293945,
+            "volumeShares": 338932
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 13:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 57.70000076293945,
+            "high": 57.70000076293945,
+            "low": 57.400001525878906,
+            "close": 57.70000076293945,
+            "volumeShares": 89500
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo",
+            "missing": true
           }
         ]
       },
       "intradayMetaByInterval": {
         "5m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.351Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.257Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
-          "missingBars": 20,
+          "missingBars": 21,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
         },
         "15m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.351Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.257Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
-          "missingBars": 20,
+          "missingBars": 21,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
         },
         "30m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.351Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.257Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
-          "missingBars": 20,
+          "missingBars": 21,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
         },
         "60m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.351Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.257Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
-          "missingBars": 20,
+          "missingBars": 21,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2426.TW?interval=5m&range=1mo"
         }
       }
@@ -37660,7 +38722,7 @@
           "high": 80.19999694824219,
           "low": 77.69999694824219,
           "close": 80,
-          "volumeShares": 581727
+          "volumeShares": 986727
         },
         {
           "date": "2026-12-01 09:30",
@@ -37969,7 +39031,7 @@
           "high": 87.5,
           "low": 80.19999694824219,
           "close": 87.5,
-          "volumeShares": 3504346
+          "volumeShares": 3746346
         },
         {
           "date": "2026-12-04 09:30",
@@ -38175,7 +39237,7 @@
           "high": 78.19999694824219,
           "low": 76.5,
           "close": 78,
-          "volumeShares": 592551
+          "volumeShares": 305827
         },
         {
           "date": "2026-12-08 09:30",
@@ -38223,7 +39285,7 @@
           "high": 78.9000015258789,
           "low": 77.69999694824219,
           "close": 78,
-          "volumeShares": 121300
+          "volumeShares": 120300
         },
         {
           "date": "2026-12-08 11:30",
@@ -38235,7 +39297,7 @@
           "high": 78.4000015258789,
           "low": 77.5999984741211,
           "close": 77.69999694824219,
-          "volumeShares": 145228
+          "volumeShares": 146228
         },
         {
           "date": "2026-12-08 12:00",
@@ -38381,7 +39443,7 @@
           "high": 80.0999984741211,
           "low": 77.19999694824219,
           "close": 77.9000015258789,
-          "volumeShares": 782221
+          "volumeShares": 310956
         },
         {
           "date": "2026-12-10 09:30",
@@ -39082,7 +40144,7 @@
           "high": 76.9000015258789,
           "low": 74.30000305175781,
           "close": 76.0999984741211,
-          "volumeShares": 445726
+          "volumeShares": 593157
         },
         {
           "date": "2026-12-21 09:30",
@@ -39180,7 +40242,7 @@
           "high": 76.5999984741211,
           "low": 75.19999694824219,
           "close": 76.5999984741211,
-          "volumeShares": 91798
+          "volumeShares": 202910
         },
         {
           "date": "2026-12-22 09:30",
@@ -39518,7 +40580,7 @@
           "to": "2026-12-28 11:30",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
           "missing": false,
-          "open": 67.9000015258789,
+          "open": 68,
           "high": 68.5,
           "low": 67.5999984741211,
           "close": 67.5999984741211,
@@ -39561,14 +40623,107 @@
           "to": "2026-12-28 13:30",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
           "missing": true
+        },
+        {
+          "date": "2026-12-29 09:00",
+          "from": "2026-12-29 09:00",
+          "to": "2026-12-29 09:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 69,
+          "high": 69.30000305175781,
+          "low": 68.0999984741211,
+          "close": 69,
+          "volumeShares": 81612
+        },
+        {
+          "date": "2026-12-29 09:30",
+          "from": "2026-12-29 09:30",
+          "to": "2026-12-29 10:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 69,
+          "high": 70.30000305175781,
+          "low": 68.9000015258789,
+          "close": 70.30000305175781,
+          "volumeShares": 150790
+        },
+        {
+          "date": "2026-12-29 10:00",
+          "from": "2026-12-29 10:00",
+          "to": "2026-12-29 10:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+          "missing": true
+        },
+        {
+          "date": "2026-12-29 10:30",
+          "from": "2026-12-29 10:30",
+          "to": "2026-12-29 11:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 70,
+          "high": 70.5,
+          "low": 69.9000015258789,
+          "close": 70.5,
+          "volumeShares": 152671
+        },
+        {
+          "date": "2026-12-29 11:00",
+          "from": "2026-12-29 11:00",
+          "to": "2026-12-29 11:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 70.30000305175781,
+          "high": 70.9000015258789,
+          "low": 70.30000305175781,
+          "close": 70.5,
+          "volumeShares": 76503
+        },
+        {
+          "date": "2026-12-29 11:30",
+          "from": "2026-12-29 11:30",
+          "to": "2026-12-29 12:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+          "missing": true
+        },
+        {
+          "date": "2026-12-29 12:00",
+          "from": "2026-12-29 12:00",
+          "to": "2026-12-29 12:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 70.0999984741211,
+          "high": 70.30000305175781,
+          "low": 70,
+          "close": 70,
+          "volumeShares": 30930
+        },
+        {
+          "date": "2026-12-29 12:30",
+          "from": "2026-12-29 12:30",
+          "to": "2026-12-29 13:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 70,
+          "high": 70.30000305175781,
+          "low": 69.69999694824219,
+          "close": 70.19999694824219,
+          "volumeShares": 64772
+        },
+        {
+          "date": "2026-12-29 13:00",
+          "from": "2026-12-29 13:00",
+          "to": "2026-12-29 13:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+          "missing": true
         }
       ],
       "intradayMeta": {
-        "checkedAt": "2026-12-28T13:47:10.215Z",
-        "fetchedAt": "2026-12-28T13:47:10.512Z",
-        "lastCompletedAt": "2026-12-28 13:30",
+        "checkedAt": "2026-12-29T07:48:33.156Z",
+        "fetchedAt": "2026-12-29T07:48:33.363Z",
+        "lastCompletedAt": "2026-12-29 13:30",
         "delayMinutes": 20,
-        "missingBars": 29,
+        "missingBars": 32,
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
       },
       "intradayByInterval": {
@@ -40171,7 +41326,7 @@
             "high": 79.4000015258789,
             "low": 77.9000015258789,
             "close": 77.9000015258789,
-            "volumeShares": 0,
+            "volumeShares": 405000,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -40856,7 +42011,7 @@
             "date": "2026-12-02 09:45",
             "from": "2026-12-02 09:45",
             "to": "2026-12-02 09:50",
-            "open": 80.69999694824219,
+            "open": 80.5999984741211,
             "high": 80.9000015258789,
             "low": 80.5999984741211,
             "close": 80.80000305175781,
@@ -41230,7 +42385,7 @@
             "date": "2026-12-02 12:35",
             "from": "2026-12-02 12:35",
             "to": "2026-12-02 12:40",
-            "open": 79.30000305175781,
+            "open": 79.80000305175781,
             "high": 79.80000305175781,
             "low": 79.19999694824219,
             "close": 79.19999694824219,
@@ -41941,7 +43096,7 @@
             "high": 81.5999984741211,
             "low": 80.19999694824219,
             "close": 81.5,
-            "volumeShares": 0,
+            "volumeShares": 242000,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -43121,7 +44276,7 @@
             "high": 77.69999694824219,
             "low": 76.5,
             "close": 77,
-            "volumeShares": 286724,
+            "volumeShares": 0,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -43440,7 +44595,7 @@
             "high": 78,
             "low": 77.69999694824219,
             "close": 78,
-            "volumeShares": 10016,
+            "volumeShares": 9016,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -43451,7 +44606,7 @@
             "high": 78,
             "low": 78,
             "close": 78,
-            "volumeShares": 2971,
+            "volumeShares": 3971,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -43817,7 +44972,7 @@
             "date": "2026-12-09 09:50",
             "from": "2026-12-09 09:50",
             "to": "2026-12-09 09:55",
-            "open": 75.69999694824219,
+            "open": 75.9000015258789,
             "high": 76.19999694824219,
             "low": 75.69999694824219,
             "close": 76,
@@ -43997,7 +45152,7 @@
             "high": 74.9000015258789,
             "low": 74.5999984741211,
             "close": 74.9000015258789,
-            "volumeShares": 19489,
+            "volumeShares": 21489,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -44008,7 +45163,7 @@
             "high": 75.0999984741211,
             "low": 74.9000015258789,
             "close": 75.0999984741211,
-            "volumeShares": 20100,
+            "volumeShares": 18100,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -44301,7 +45456,7 @@
             "high": 79.9000015258789,
             "low": 77.19999694824219,
             "close": 79.5999984741211,
-            "volumeShares": 471265,
+            "volumeShares": 0,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -44418,7 +45573,7 @@
             "date": "2026-12-10 09:55",
             "from": "2026-12-10 09:55",
             "to": "2026-12-10 10:00",
-            "open": 77.0999984741211,
+            "open": 77.19999694824219,
             "high": 77.30000305175781,
             "low": 77.0999984741211,
             "close": 77.30000305175781,
@@ -47085,7 +48240,7 @@
             "date": "2026-12-16 12:20",
             "from": "2026-12-16 12:20",
             "to": "2026-12-16 12:25",
-            "open": 70.4000015258789,
+            "open": 70.5,
             "high": 70.80000305175781,
             "low": 70.30000305175781,
             "close": 70.80000305175781,
@@ -47210,7 +48365,7 @@
             "high": 71.69999694824219,
             "low": 71,
             "close": 71.4000015258789,
-            "volumeShares": 60495,
+            "volumeShares": 0,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -47221,7 +48376,7 @@
             "high": 71.5999984741211,
             "low": 71.0999984741211,
             "close": 71.5,
-            "volumeShares": 118483,
+            "volumeShares": 2271063,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -47290,7 +48445,7 @@
             "date": "2026-12-17 09:25",
             "from": "2026-12-17 09:25",
             "to": "2026-12-17 09:30",
-            "open": 74.30000305175781,
+            "open": 74,
             "high": 74.30000305175781,
             "low": 73.9000015258789,
             "close": 73.9000015258789,
@@ -48125,7 +49280,7 @@
             "date": "2026-12-18 11:20",
             "from": "2026-12-18 11:20",
             "to": "2026-12-18 11:25",
-            "open": 73.69999694824219,
+            "open": 73.5999984741211,
             "high": 73.9000015258789,
             "low": 73,
             "close": 73.69999694824219,
@@ -48422,7 +49577,7 @@
             "high": 75.5,
             "low": 74.30000305175781,
             "close": 75.4000015258789,
-            "volumeShares": 34723,
+            "volumeShares": 182154,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -48631,7 +49786,7 @@
             "high": 76.5,
             "low": 76.19999694824219,
             "close": 76.5,
-            "volumeShares": 61045,
+            "volumeShares": 64045,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -48642,7 +49797,7 @@
             "high": 76.5999984741211,
             "low": 76.5,
             "close": 76.5999984741211,
-            "volumeShares": 9311,
+            "volumeShares": 6311,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -48997,7 +50152,7 @@
             "high": 76.5,
             "low": 75.19999694824219,
             "close": 75.19999694824219,
-            "volumeShares": 0,
+            "volumeShares": 111112,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           },
           {
@@ -51011,7 +52166,7 @@
             "date": "2026-12-28 11:00",
             "from": "2026-12-28 11:00",
             "to": "2026-12-28 11:05",
-            "open": 67.9000015258789,
+            "open": 68,
             "high": 68.5,
             "low": 67.9000015258789,
             "close": 68,
@@ -51328,6 +52483,584 @@
             "to": "2026-12-28 13:30",
             "missing": true,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 09:05",
+            "open": 69,
+            "high": 69,
+            "low": 68.0999984741211,
+            "close": 68.30000305175781,
+            "volumeShares": 0,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:05",
+            "from": "2026-12-29 09:05",
+            "to": "2026-12-29 09:10",
+            "open": 68.30000305175781,
+            "high": 68.9000015258789,
+            "low": 68.30000305175781,
+            "close": 68.9000015258789,
+            "volumeShares": 25368,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:10",
+            "from": "2026-12-29 09:10",
+            "to": "2026-12-29 09:15",
+            "open": 68.80000305175781,
+            "high": 69,
+            "low": 68.80000305175781,
+            "close": 68.9000015258789,
+            "volumeShares": 19102,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:15",
+            "from": "2026-12-29 09:15",
+            "to": "2026-12-29 09:20",
+            "open": 68.9000015258789,
+            "high": 69.30000305175781,
+            "low": 68.80000305175781,
+            "close": 69.19999694824219,
+            "volumeShares": 23081,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:20",
+            "from": "2026-12-29 09:20",
+            "to": "2026-12-29 09:25",
+            "open": 69.0999984741211,
+            "high": 69.0999984741211,
+            "low": 68.9000015258789,
+            "close": 68.9000015258789,
+            "volumeShares": 12745,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:25",
+            "from": "2026-12-29 09:25",
+            "to": "2026-12-29 09:30",
+            "open": 69,
+            "high": 69,
+            "low": 69,
+            "close": 69,
+            "volumeShares": 1316,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:30",
+            "from": "2026-12-29 09:30",
+            "to": "2026-12-29 09:35",
+            "open": 69,
+            "high": 69.0999984741211,
+            "low": 69,
+            "close": 69,
+            "volumeShares": 5082,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:35",
+            "from": "2026-12-29 09:35",
+            "to": "2026-12-29 09:40",
+            "open": 69,
+            "high": 69.4000015258789,
+            "low": 68.9000015258789,
+            "close": 69.19999694824219,
+            "volumeShares": 27307,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:40",
+            "from": "2026-12-29 09:40",
+            "to": "2026-12-29 09:45",
+            "open": 69.0999984741211,
+            "high": 69.5,
+            "low": 69.0999984741211,
+            "close": 69.5,
+            "volumeShares": 29614,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:45",
+            "from": "2026-12-29 09:45",
+            "to": "2026-12-29 09:50",
+            "open": 69.5999984741211,
+            "high": 69.80000305175781,
+            "low": 69.5,
+            "close": 69.80000305175781,
+            "volumeShares": 19360,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:50",
+            "from": "2026-12-29 09:50",
+            "to": "2026-12-29 09:55",
+            "open": 69.80000305175781,
+            "high": 70.0999984741211,
+            "low": 69.80000305175781,
+            "close": 70,
+            "volumeShares": 50235,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:55",
+            "from": "2026-12-29 09:55",
+            "to": "2026-12-29 10:00",
+            "open": 70,
+            "high": 70.30000305175781,
+            "low": 70,
+            "close": 70.30000305175781,
+            "volumeShares": 19192,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 10:05",
+            "open": 70.0999984741211,
+            "high": 70.0999984741211,
+            "low": 69.80000305175781,
+            "close": 69.80000305175781,
+            "volumeShares": 23122,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:05",
+            "from": "2026-12-29 10:05",
+            "to": "2026-12-29 10:10",
+            "open": 69.5,
+            "high": 69.69999694824219,
+            "low": 69.5,
+            "close": 69.69999694824219,
+            "volumeShares": 8753,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:10",
+            "from": "2026-12-29 10:10",
+            "to": "2026-12-29 10:15",
+            "missing": true,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:15",
+            "from": "2026-12-29 10:15",
+            "to": "2026-12-29 10:20",
+            "open": 69.69999694824219,
+            "high": 69.9000015258789,
+            "low": 69.69999694824219,
+            "close": 69.80000305175781,
+            "volumeShares": 14623,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:20",
+            "from": "2026-12-29 10:20",
+            "to": "2026-12-29 10:25",
+            "missing": true,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:25",
+            "from": "2026-12-29 10:25",
+            "to": "2026-12-29 10:30",
+            "open": 69.80000305175781,
+            "high": 69.9000015258789,
+            "low": 69.80000305175781,
+            "close": 69.9000015258789,
+            "volumeShares": 3383,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:30",
+            "from": "2026-12-29 10:30",
+            "to": "2026-12-29 10:35",
+            "open": 70,
+            "high": 70,
+            "low": 69.9000015258789,
+            "close": 69.9000015258789,
+            "volumeShares": 6008,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:35",
+            "from": "2026-12-29 10:35",
+            "to": "2026-12-29 10:40",
+            "open": 69.9000015258789,
+            "high": 70.0999984741211,
+            "low": 69.9000015258789,
+            "close": 69.9000015258789,
+            "volumeShares": 26473,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:40",
+            "from": "2026-12-29 10:40",
+            "to": "2026-12-29 10:45",
+            "open": 70,
+            "high": 70.0999984741211,
+            "low": 70,
+            "close": 70.0999984741211,
+            "volumeShares": 3035,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:45",
+            "from": "2026-12-29 10:45",
+            "to": "2026-12-29 10:50",
+            "open": 70.0999984741211,
+            "high": 70.5,
+            "low": 70.0999984741211,
+            "close": 70.30000305175781,
+            "volumeShares": 80078,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:50",
+            "from": "2026-12-29 10:50",
+            "to": "2026-12-29 10:55",
+            "open": 70.30000305175781,
+            "high": 70.30000305175781,
+            "low": 70.19999694824219,
+            "close": 70.19999694824219,
+            "volumeShares": 6001,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:55",
+            "from": "2026-12-29 10:55",
+            "to": "2026-12-29 11:00",
+            "open": 70.19999694824219,
+            "high": 70.5,
+            "low": 70.19999694824219,
+            "close": 70.5,
+            "volumeShares": 31076,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 11:05",
+            "open": 70.30000305175781,
+            "high": 70.5,
+            "low": 70.30000305175781,
+            "close": 70.5,
+            "volumeShares": 6823,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:05",
+            "from": "2026-12-29 11:05",
+            "to": "2026-12-29 11:10",
+            "open": 70.5999984741211,
+            "high": 70.5999984741211,
+            "low": 70.4000015258789,
+            "close": 70.4000015258789,
+            "volumeShares": 6013,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:10",
+            "from": "2026-12-29 11:10",
+            "to": "2026-12-29 11:15",
+            "open": 70.5,
+            "high": 70.5999984741211,
+            "low": 70.5,
+            "close": 70.5999984741211,
+            "volumeShares": 20552,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:15",
+            "from": "2026-12-29 11:15",
+            "to": "2026-12-29 11:20",
+            "open": 70.5999984741211,
+            "high": 70.9000015258789,
+            "low": 70.5999984741211,
+            "close": 70.9000015258789,
+            "volumeShares": 23243,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:20",
+            "from": "2026-12-29 11:20",
+            "to": "2026-12-29 11:25",
+            "open": 70.80000305175781,
+            "high": 70.9000015258789,
+            "low": 70.69999694824219,
+            "close": 70.9000015258789,
+            "volumeShares": 3261,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:25",
+            "from": "2026-12-29 11:25",
+            "to": "2026-12-29 11:30",
+            "open": 70.9000015258789,
+            "high": 70.9000015258789,
+            "low": 70.4000015258789,
+            "close": 70.5,
+            "volumeShares": 16611,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:30",
+            "from": "2026-12-29 11:30",
+            "to": "2026-12-29 11:35",
+            "missing": true,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:35",
+            "from": "2026-12-29 11:35",
+            "to": "2026-12-29 11:40",
+            "open": 70.19999694824219,
+            "high": 70.19999694824219,
+            "low": 70.19999694824219,
+            "close": 70.19999694824219,
+            "volumeShares": 5681,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:40",
+            "from": "2026-12-29 11:40",
+            "to": "2026-12-29 11:45",
+            "open": 70.19999694824219,
+            "high": 70.4000015258789,
+            "low": 70.0999984741211,
+            "close": 70.19999694824219,
+            "volumeShares": 16857,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:45",
+            "from": "2026-12-29 11:45",
+            "to": "2026-12-29 11:50",
+            "open": 70.19999694824219,
+            "high": 70.19999694824219,
+            "low": 70.19999694824219,
+            "close": 70.19999694824219,
+            "volumeShares": 1080,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:50",
+            "from": "2026-12-29 11:50",
+            "to": "2026-12-29 11:55",
+            "open": 70.0999984741211,
+            "high": 70.0999984741211,
+            "low": 70.0999984741211,
+            "close": 70.0999984741211,
+            "volumeShares": 2008,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:55",
+            "from": "2026-12-29 11:55",
+            "to": "2026-12-29 12:00",
+            "open": 70.0999984741211,
+            "high": 70.0999984741211,
+            "low": 70.0999984741211,
+            "close": 70.0999984741211,
+            "volumeShares": 1204,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 12:05",
+            "open": 70.0999984741211,
+            "high": 70.0999984741211,
+            "low": 70.0999984741211,
+            "close": 70.0999984741211,
+            "volumeShares": 5119,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:05",
+            "from": "2026-12-29 12:05",
+            "to": "2026-12-29 12:10",
+            "open": 70.19999694824219,
+            "high": 70.19999694824219,
+            "low": 70.19999694824219,
+            "close": 70.19999694824219,
+            "volumeShares": 1020,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:10",
+            "from": "2026-12-29 12:10",
+            "to": "2026-12-29 12:15",
+            "open": 70.0999984741211,
+            "high": 70.30000305175781,
+            "low": 70.0999984741211,
+            "close": 70.30000305175781,
+            "volumeShares": 7367,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:15",
+            "from": "2026-12-29 12:15",
+            "to": "2026-12-29 12:20",
+            "open": 70.30000305175781,
+            "high": 70.30000305175781,
+            "low": 70.0999984741211,
+            "close": 70.0999984741211,
+            "volumeShares": 6002,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:20",
+            "from": "2026-12-29 12:20",
+            "to": "2026-12-29 12:25",
+            "open": 70,
+            "high": 70.0999984741211,
+            "low": 70,
+            "close": 70.0999984741211,
+            "volumeShares": 4000,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:25",
+            "from": "2026-12-29 12:25",
+            "to": "2026-12-29 12:30",
+            "open": 70.0999984741211,
+            "high": 70.0999984741211,
+            "low": 70,
+            "close": 70,
+            "volumeShares": 7422,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:30",
+            "from": "2026-12-29 12:30",
+            "to": "2026-12-29 12:35",
+            "open": 70,
+            "high": 70,
+            "low": 70,
+            "close": 70,
+            "volumeShares": 3181,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:35",
+            "from": "2026-12-29 12:35",
+            "to": "2026-12-29 12:40",
+            "open": 69.80000305175781,
+            "high": 69.9000015258789,
+            "low": 69.69999694824219,
+            "close": 69.69999694824219,
+            "volumeShares": 26437,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:40",
+            "from": "2026-12-29 12:40",
+            "to": "2026-12-29 12:45",
+            "open": 70,
+            "high": 70.19999694824219,
+            "low": 69.9000015258789,
+            "close": 70.19999694824219,
+            "volumeShares": 15006,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:45",
+            "from": "2026-12-29 12:45",
+            "to": "2026-12-29 12:50",
+            "open": 70.19999694824219,
+            "high": 70.30000305175781,
+            "low": 70,
+            "close": 70.30000305175781,
+            "volumeShares": 15079,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:50",
+            "from": "2026-12-29 12:50",
+            "to": "2026-12-29 12:55",
+            "open": 70.19999694824219,
+            "high": 70.19999694824219,
+            "low": 70.19999694824219,
+            "close": 70.19999694824219,
+            "volumeShares": 1066,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:55",
+            "from": "2026-12-29 12:55",
+            "to": "2026-12-29 13:00",
+            "open": 70.30000305175781,
+            "high": 70.30000305175781,
+            "low": 70.19999694824219,
+            "close": 70.19999694824219,
+            "volumeShares": 4003,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:05",
+            "open": 70.19999694824219,
+            "high": 70.30000305175781,
+            "low": 70.19999694824219,
+            "close": 70.19999694824219,
+            "volumeShares": 6500,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:05",
+            "from": "2026-12-29 13:05",
+            "to": "2026-12-29 13:10",
+            "open": 70.30000305175781,
+            "high": 70.4000015258789,
+            "low": 70.30000305175781,
+            "close": 70.4000015258789,
+            "volumeShares": 11249,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:10",
+            "from": "2026-12-29 13:10",
+            "to": "2026-12-29 13:15",
+            "open": 70.5,
+            "high": 70.5,
+            "low": 70.19999694824219,
+            "close": 70.30000305175781,
+            "volumeShares": 11111,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:15",
+            "from": "2026-12-29 13:15",
+            "to": "2026-12-29 13:20",
+            "open": 70.4000015258789,
+            "high": 70.4000015258789,
+            "low": 70.0999984741211,
+            "close": 70.4000015258789,
+            "volumeShares": 19012,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:20",
+            "from": "2026-12-29 13:20",
+            "to": "2026-12-29 13:25",
+            "open": 70.30000305175781,
+            "high": 70.5,
+            "low": 70.30000305175781,
+            "close": 70.4000015258789,
+            "volumeShares": 20696,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:25",
+            "from": "2026-12-29 13:25",
+            "to": "2026-12-29 13:30",
+            "missing": true,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
           }
         ],
         "15m": [
@@ -51552,7 +53285,7 @@
             "high": 79.4000015258789,
             "low": 77.69999694824219,
             "close": 78.80000305175781,
-            "volumeShares": 245267
+            "volumeShares": 650267
           },
           {
             "date": "2026-12-01 09:15",
@@ -51795,7 +53528,7 @@
             "to": "2026-12-02 10:00",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 80.69999694824219,
+            "open": 80.5999984741211,
             "high": 80.9000015258789,
             "low": 79.9000015258789,
             "close": 80.30000305175781,
@@ -52185,7 +53918,7 @@
             "high": 86.5999984741211,
             "low": 80.19999694824219,
             "close": 84.5,
-            "volumeShares": 1064425
+            "volumeShares": 1306425
           },
           {
             "date": "2026-12-04 09:15",
@@ -52607,7 +54340,7 @@
             "high": 77.80000305175781,
             "low": 76.5,
             "close": 77.0999984741211,
-            "volumeShares": 409539
+            "volumeShares": 122815
           },
           {
             "date": "2026-12-08 09:15",
@@ -52715,7 +54448,7 @@
             "high": 78,
             "low": 77.69999694824219,
             "close": 78,
-            "volumeShares": 60547
+            "volumeShares": 59547
           },
           {
             "date": "2026-12-08 11:30",
@@ -52727,7 +54460,7 @@
             "high": 78.4000015258789,
             "low": 77.69999694824219,
             "close": 78.19999694824219,
-            "volumeShares": 98826
+            "volumeShares": 99826
           },
           {
             "date": "2026-12-08 11:45",
@@ -52914,7 +54647,7 @@
             "high": 74.9000015258789,
             "low": 74.5,
             "close": 74.9000015258789,
-            "volumeShares": 42859
+            "volumeShares": 44859
           },
           {
             "date": "2026-12-09 11:15",
@@ -52926,7 +54659,7 @@
             "high": 75.0999984741211,
             "low": 74.5,
             "close": 74.5,
-            "volumeShares": 63962
+            "volumeShares": 61962
           },
           {
             "date": "2026-12-09 11:30",
@@ -53029,7 +54762,7 @@
             "high": 80.0999984741211,
             "low": 77.19999694824219,
             "close": 78.30000305175781,
-            "volumeShares": 673260
+            "volumeShares": 201995
           },
           {
             "date": "2026-12-10 09:15",
@@ -54481,7 +56214,7 @@
             "high": 76.4000015258789,
             "low": 74.30000305175781,
             "close": 76.0999984741211,
-            "volumeShares": 127661
+            "volumeShares": 275092
           },
           {
             "date": "2026-12-21 09:15",
@@ -54553,7 +56286,7 @@
             "high": 76.9000015258789,
             "low": 76.19999694824219,
             "close": 76.5,
-            "volumeShares": 88196
+            "volumeShares": 91196
           },
           {
             "date": "2026-12-21 10:45",
@@ -54565,7 +56298,7 @@
             "high": 76.80000305175781,
             "low": 76.4000015258789,
             "close": 76.69999694824219,
-            "volumeShares": 31201
+            "volumeShares": 28201
           },
           {
             "date": "2026-12-21 11:00",
@@ -54687,7 +56420,7 @@
             "high": 76.5,
             "low": 75.19999694824219,
             "close": 76.30000305175781,
-            "volumeShares": 42266
+            "volumeShares": 153378
           },
           {
             "date": "2026-12-22 09:15",
@@ -55392,7 +57125,7 @@
             "to": "2026-12-28 11:15",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 67.9000015258789,
+            "open": 68,
             "high": 68.5,
             "low": 67.9000015258789,
             "close": 68,
@@ -55493,6 +57226,202 @@
             "date": "2026-12-28 13:15",
             "from": "2026-12-28 13:15",
             "to": "2026-12-28 13:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": true
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 09:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 69,
+            "high": 69,
+            "low": 68.0999984741211,
+            "close": 68.9000015258789,
+            "volumeShares": 44470
+          },
+          {
+            "date": "2026-12-29 09:15",
+            "from": "2026-12-29 09:15",
+            "to": "2026-12-29 09:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 68.9000015258789,
+            "high": 69.30000305175781,
+            "low": 68.80000305175781,
+            "close": 69,
+            "volumeShares": 37142
+          },
+          {
+            "date": "2026-12-29 09:30",
+            "from": "2026-12-29 09:30",
+            "to": "2026-12-29 09:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 69,
+            "high": 69.5,
+            "low": 68.9000015258789,
+            "close": 69.5,
+            "volumeShares": 62003
+          },
+          {
+            "date": "2026-12-29 09:45",
+            "from": "2026-12-29 09:45",
+            "to": "2026-12-29 10:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 69.5999984741211,
+            "high": 70.30000305175781,
+            "low": 69.5,
+            "close": 70.30000305175781,
+            "volumeShares": 88787
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 10:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": true
+          },
+          {
+            "date": "2026-12-29 10:15",
+            "from": "2026-12-29 10:15",
+            "to": "2026-12-29 10:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": true
+          },
+          {
+            "date": "2026-12-29 10:30",
+            "from": "2026-12-29 10:30",
+            "to": "2026-12-29 10:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70,
+            "high": 70.0999984741211,
+            "low": 69.9000015258789,
+            "close": 70.0999984741211,
+            "volumeShares": 35516
+          },
+          {
+            "date": "2026-12-29 10:45",
+            "from": "2026-12-29 10:45",
+            "to": "2026-12-29 11:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.0999984741211,
+            "high": 70.5,
+            "low": 70.0999984741211,
+            "close": 70.5,
+            "volumeShares": 117155
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 11:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.30000305175781,
+            "high": 70.5999984741211,
+            "low": 70.30000305175781,
+            "close": 70.5999984741211,
+            "volumeShares": 33388
+          },
+          {
+            "date": "2026-12-29 11:15",
+            "from": "2026-12-29 11:15",
+            "to": "2026-12-29 11:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.5999984741211,
+            "high": 70.9000015258789,
+            "low": 70.4000015258789,
+            "close": 70.5,
+            "volumeShares": 43115
+          },
+          {
+            "date": "2026-12-29 11:30",
+            "from": "2026-12-29 11:30",
+            "to": "2026-12-29 11:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": true
+          },
+          {
+            "date": "2026-12-29 11:45",
+            "from": "2026-12-29 11:45",
+            "to": "2026-12-29 12:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.19999694824219,
+            "high": 70.19999694824219,
+            "low": 70.0999984741211,
+            "close": 70.0999984741211,
+            "volumeShares": 4292
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 12:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.0999984741211,
+            "high": 70.30000305175781,
+            "low": 70.0999984741211,
+            "close": 70.30000305175781,
+            "volumeShares": 13506
+          },
+          {
+            "date": "2026-12-29 12:15",
+            "from": "2026-12-29 12:15",
+            "to": "2026-12-29 12:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.30000305175781,
+            "high": 70.30000305175781,
+            "low": 70,
+            "close": 70,
+            "volumeShares": 17424
+          },
+          {
+            "date": "2026-12-29 12:30",
+            "from": "2026-12-29 12:30",
+            "to": "2026-12-29 12:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70,
+            "high": 70.19999694824219,
+            "low": 69.69999694824219,
+            "close": 70.19999694824219,
+            "volumeShares": 44624
+          },
+          {
+            "date": "2026-12-29 12:45",
+            "from": "2026-12-29 12:45",
+            "to": "2026-12-29 13:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.19999694824219,
+            "high": 70.30000305175781,
+            "low": 70,
+            "close": 70.19999694824219,
+            "volumeShares": 20148
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.19999694824219,
+            "high": 70.5,
+            "low": 70.19999694824219,
+            "close": 70.30000305175781,
+            "volumeShares": 28860
+          },
+          {
+            "date": "2026-12-29 13:15",
+            "from": "2026-12-29 13:15",
+            "to": "2026-12-29 13:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
             "missing": true
           }
@@ -55611,7 +57540,7 @@
             "high": 80.19999694824219,
             "low": 77.69999694824219,
             "close": 80,
-            "volumeShares": 581727
+            "volumeShares": 986727
           },
           {
             "date": "2026-12-01 09:30",
@@ -55920,7 +57849,7 @@
             "high": 87.5,
             "low": 80.19999694824219,
             "close": 87.5,
-            "volumeShares": 3504346
+            "volumeShares": 3746346
           },
           {
             "date": "2026-12-04 09:30",
@@ -56126,7 +58055,7 @@
             "high": 78.19999694824219,
             "low": 76.5,
             "close": 78,
-            "volumeShares": 592551
+            "volumeShares": 305827
           },
           {
             "date": "2026-12-08 09:30",
@@ -56174,7 +58103,7 @@
             "high": 78.9000015258789,
             "low": 77.69999694824219,
             "close": 78,
-            "volumeShares": 121300
+            "volumeShares": 120300
           },
           {
             "date": "2026-12-08 11:30",
@@ -56186,7 +58115,7 @@
             "high": 78.4000015258789,
             "low": 77.5999984741211,
             "close": 77.69999694824219,
-            "volumeShares": 145228
+            "volumeShares": 146228
           },
           {
             "date": "2026-12-08 12:00",
@@ -56332,7 +58261,7 @@
             "high": 80.0999984741211,
             "low": 77.19999694824219,
             "close": 77.9000015258789,
-            "volumeShares": 782221
+            "volumeShares": 310956
           },
           {
             "date": "2026-12-10 09:30",
@@ -57033,7 +58962,7 @@
             "high": 76.9000015258789,
             "low": 74.30000305175781,
             "close": 76.0999984741211,
-            "volumeShares": 445726
+            "volumeShares": 593157
           },
           {
             "date": "2026-12-21 09:30",
@@ -57131,7 +59060,7 @@
             "high": 76.5999984741211,
             "low": 75.19999694824219,
             "close": 76.5999984741211,
-            "volumeShares": 91798
+            "volumeShares": 202910
           },
           {
             "date": "2026-12-22 09:30",
@@ -57469,7 +59398,7 @@
             "to": "2026-12-28 11:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 67.9000015258789,
+            "open": 68,
             "high": 68.5,
             "low": 67.5999984741211,
             "close": 67.5999984741211,
@@ -57510,6 +59439,99 @@
             "date": "2026-12-28 13:00",
             "from": "2026-12-28 13:00",
             "to": "2026-12-28 13:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": true
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 09:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 69,
+            "high": 69.30000305175781,
+            "low": 68.0999984741211,
+            "close": 69,
+            "volumeShares": 81612
+          },
+          {
+            "date": "2026-12-29 09:30",
+            "from": "2026-12-29 09:30",
+            "to": "2026-12-29 10:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 69,
+            "high": 70.30000305175781,
+            "low": 68.9000015258789,
+            "close": 70.30000305175781,
+            "volumeShares": 150790
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 10:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": true
+          },
+          {
+            "date": "2026-12-29 10:30",
+            "from": "2026-12-29 10:30",
+            "to": "2026-12-29 11:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70,
+            "high": 70.5,
+            "low": 69.9000015258789,
+            "close": 70.5,
+            "volumeShares": 152671
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 11:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.30000305175781,
+            "high": 70.9000015258789,
+            "low": 70.30000305175781,
+            "close": 70.5,
+            "volumeShares": 76503
+          },
+          {
+            "date": "2026-12-29 11:30",
+            "from": "2026-12-29 11:30",
+            "to": "2026-12-29 12:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": true
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 12:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.0999984741211,
+            "high": 70.30000305175781,
+            "low": 70,
+            "close": 70,
+            "volumeShares": 30930
+          },
+          {
+            "date": "2026-12-29 12:30",
+            "from": "2026-12-29 12:30",
+            "to": "2026-12-29 13:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70,
+            "high": 70.30000305175781,
+            "low": 69.69999694824219,
+            "close": 70.19999694824219,
+            "volumeShares": 64772
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
             "missing": true
           }
@@ -57580,7 +59602,7 @@
             "high": 80.69999694824219,
             "low": 77.69999694824219,
             "close": 80,
-            "volumeShares": 914599
+            "volumeShares": 1319599
           },
           {
             "date": "2026-12-01 10:00",
@@ -57745,7 +59767,7 @@
             "high": 87.5,
             "low": 80.19999694824219,
             "close": 87.5,
-            "volumeShares": 3817868
+            "volumeShares": 4059868
           },
           {
             "date": "2026-12-04 10:00",
@@ -57855,7 +59877,7 @@
             "high": 78.5,
             "low": 76.5,
             "close": 77.4000015258789,
-            "volumeShares": 779199
+            "volumeShares": 492475
           },
           {
             "date": "2026-12-08 10:00",
@@ -57965,7 +59987,7 @@
             "high": 80.0999984741211,
             "low": 76.69999694824219,
             "close": 77.30000305175781,
-            "volumeShares": 1175828
+            "volumeShares": 704563
           },
           {
             "date": "2026-12-10 10:00",
@@ -58330,7 +60352,7 @@
             "high": 77.30000305175781,
             "low": 74.30000305175781,
             "close": 76.69999694824219,
-            "volumeShares": 712208
+            "volumeShares": 859639
           },
           {
             "date": "2026-12-21 10:00",
@@ -58380,7 +60402,7 @@
             "high": 77.4000015258789,
             "low": 75.19999694824219,
             "close": 77.0999984741211,
-            "volumeShares": 213300
+            "volumeShares": 324412
           },
           {
             "date": "2026-12-22 10:00",
@@ -58550,7 +60572,7 @@
             "to": "2026-12-28 12:00",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 67.9000015258789,
+            "open": 68,
             "high": 68.5,
             "low": 67.5,
             "close": 67.9000015258789,
@@ -58569,40 +60591,85 @@
             "to": "2026-12-28 13:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
             "missing": true
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 10:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 69,
+            "high": 70.30000305175781,
+            "low": 68.0999984741211,
+            "close": 70.30000305175781,
+            "volumeShares": 232402
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 11:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": true
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 12:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": true
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 13:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 70.0999984741211,
+            "high": 70.30000305175781,
+            "low": 69.69999694824219,
+            "close": 70.19999694824219,
+            "volumeShares": 95702
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo",
+            "missing": true
           }
         ]
       },
       "intradayMetaByInterval": {
         "5m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.512Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.363Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
-          "missingBars": 31,
+          "missingBars": 35,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
         },
         "15m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.512Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.363Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
-          "missingBars": 31,
+          "missingBars": 35,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
         },
         "30m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.512Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.363Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
-          "missingBars": 29,
+          "missingBars": 32,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
         },
         "60m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.512Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.363Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
-          "missingBars": 29,
+          "missingBars": 32,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/3714.TW?interval=5m&range=1mo"
         }
       }
@@ -66844,7 +68911,7 @@
           "high": 26.75,
           "low": 26.25,
           "close": 26.75,
-          "volumeShares": 19387036
+          "volumeShares": 29403036
         },
         {
           "date": "2026-12-01 09:30",
@@ -67153,7 +69220,7 @@
           "high": 27.25,
           "low": 26,
           "close": 26.399999618530273,
-          "volumeShares": 23510958
+          "volumeShares": 34260958
         },
         {
           "date": "2026-12-04 09:30",
@@ -67197,7 +69264,7 @@
           "to": "2026-12-04 11:30",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
           "missing": false,
-          "open": 26.149999618530273,
+          "open": 26.200000762939453,
           "high": 26.299999237060547,
           "low": 26,
           "close": 26.049999237060547,
@@ -67359,7 +69426,7 @@
           "high": 25.100000381469727,
           "low": 24.149999618530273,
           "close": 25,
-          "volumeShares": 28849391
+          "volumeShares": 19406306
         },
         {
           "date": "2026-12-08 09:30",
@@ -67565,7 +69632,7 @@
           "high": 25.049999237060547,
           "low": 24.600000381469727,
           "close": 24.649999618530273,
-          "volumeShares": 22705848
+          "volumeShares": 12264294
         },
         {
           "date": "2026-12-10 09:30",
@@ -68183,7 +70250,7 @@
           "high": 23.799999237060547,
           "low": 22.799999237060547,
           "close": 23,
-          "volumeShares": 33573065
+          "volumeShares": 21025760
         },
         {
           "date": "2026-12-18 09:30",
@@ -68389,7 +70456,7 @@
           "high": 22.75,
           "low": 22.200000762939453,
           "close": 22.75,
-          "volumeShares": 8327922
+          "volumeShares": 14516697
         },
         {
           "date": "2026-12-22 09:30",
@@ -68639,7 +70706,7 @@
           "to": "2026-12-24 11:30",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
           "missing": false,
-          "open": 21.149999618530273,
+          "open": 21.100000381469727,
           "high": 21.200000762939453,
           "low": 20.950000762939453,
           "close": 20.950000762939453,
@@ -68790,12 +70857,121 @@
           "to": "2026-12-28 13:30",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
           "missing": true
+        },
+        {
+          "date": "2026-12-29 09:00",
+          "from": "2026-12-29 09:00",
+          "to": "2026-12-29 09:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 21.049999237060547,
+          "high": 21.399999618530273,
+          "low": 20.799999237060547,
+          "close": 21.25,
+          "volumeShares": 11948913
+        },
+        {
+          "date": "2026-12-29 09:30",
+          "from": "2026-12-29 09:30",
+          "to": "2026-12-29 10:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 21.25,
+          "high": 21.399999618530273,
+          "low": 21.049999237060547,
+          "close": 21.299999237060547,
+          "volumeShares": 6358026
+        },
+        {
+          "date": "2026-12-29 10:00",
+          "from": "2026-12-29 10:00",
+          "to": "2026-12-29 10:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 21.299999237060547,
+          "high": 21.350000381469727,
+          "low": 21.100000381469727,
+          "close": 21.299999237060547,
+          "volumeShares": 2203712
+        },
+        {
+          "date": "2026-12-29 10:30",
+          "from": "2026-12-29 10:30",
+          "to": "2026-12-29 11:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 21.299999237060547,
+          "high": 21.5,
+          "low": 21.200000762939453,
+          "close": 21.5,
+          "volumeShares": 5625769
+        },
+        {
+          "date": "2026-12-29 11:00",
+          "from": "2026-12-29 11:00",
+          "to": "2026-12-29 11:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 21.5,
+          "high": 21.549999237060547,
+          "low": 21.350000381469727,
+          "close": 21.450000762939453,
+          "volumeShares": 6526612
+        },
+        {
+          "date": "2026-12-29 11:30",
+          "from": "2026-12-29 11:30",
+          "to": "2026-12-29 12:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 21.450000762939453,
+          "high": 21.450000762939453,
+          "low": 21.299999237060547,
+          "close": 21.299999237060547,
+          "volumeShares": 1672356
+        },
+        {
+          "date": "2026-12-29 12:00",
+          "from": "2026-12-29 12:00",
+          "to": "2026-12-29 12:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 21.299999237060547,
+          "high": 21.350000381469727,
+          "low": 21.25,
+          "close": 21.299999237060547,
+          "volumeShares": 1725130
+        },
+        {
+          "date": "2026-12-29 12:30",
+          "from": "2026-12-29 12:30",
+          "to": "2026-12-29 13:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+          "missing": false,
+          "open": 21.299999237060547,
+          "high": 21.399999618530273,
+          "low": 21.149999618530273,
+          "close": 21.350000381469727,
+          "volumeShares": 4752889
+        },
+        {
+          "date": "2026-12-29 13:00",
+          "from": "2026-12-29 13:00",
+          "to": "2026-12-29 13:30",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+          "missing": false,
+          "closingAuctionMerged": true,
+          "open": 21.350000381469727,
+          "high": 21.399999618530273,
+          "low": 21.299999237060547,
+          "close": 21.350000381469727,
+          "volumeShares": null
         }
       ],
       "intradayMeta": {
-        "checkedAt": "2026-12-28T13:47:10.215Z",
-        "fetchedAt": "2026-12-28T13:47:10.648Z",
-        "lastCompletedAt": "2026-12-28 13:30",
+        "checkedAt": "2026-12-29T07:48:33.156Z",
+        "fetchedAt": "2026-12-29T07:48:33.452Z",
+        "lastCompletedAt": "2026-12-29 13:30",
         "delayMinutes": 20,
         "missingBars": 20,
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
@@ -68941,8 +71117,8 @@
             "open": 26.049999237060547,
             "high": 26.049999237060547,
             "low": 25.950000762939453,
-            "close": 26,
-            "volumeShares": 716826,
+            "close": 25.950000762939453,
+            "volumeShares": 718826,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -68953,7 +71129,7 @@
             "high": 26.049999237060547,
             "low": 25.950000762939453,
             "close": 26,
-            "volumeShares": 1060452,
+            "volumeShares": 1058452,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -69400,7 +71576,7 @@
             "high": 26.649999618530273,
             "low": 26.299999237060547,
             "close": 26.450000762939453,
-            "volumeShares": 0,
+            "volumeShares": 10016000,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -69575,8 +71751,8 @@
             "open": 26.950000762939453,
             "high": 27.100000381469727,
             "low": 26.950000762939453,
-            "close": 27.049999237060547,
-            "volumeShares": 1975223,
+            "close": 27.100000381469727,
+            "volumeShares": 1976223,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -69587,7 +71763,7 @@
             "high": 27.149999618530273,
             "low": 26.950000762939453,
             "close": 26.950000762939453,
-            "volumeShares": 2360993,
+            "volumeShares": 2359993,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -71170,7 +73346,7 @@
             "high": 27.25,
             "low": 26.649999618530273,
             "close": 26.700000762939453,
-            "volumeShares": 0,
+            "volumeShares": 10750000,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -71430,7 +73606,7 @@
             "date": "2026-12-04 11:00",
             "from": "2026-12-04 11:00",
             "to": "2026-12-04 11:05",
-            "open": 26.149999618530273,
+            "open": 26.200000762939453,
             "high": 26.25,
             "low": 26.149999618530273,
             "close": 26.25,
@@ -71826,7 +74002,7 @@
             "high": 24.5,
             "low": 24.100000381469727,
             "close": 24.5,
-            "volumeShares": 3494475,
+            "volumeShares": 3490475,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -71837,7 +74013,7 @@
             "high": 24.649999618530273,
             "low": 24.399999618530273,
             "close": 24.600000381469727,
-            "volumeShares": 3134327,
+            "volumeShares": 3138327,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -72350,7 +74526,7 @@
             "high": 24.700000762939453,
             "low": 24.149999618530273,
             "close": 24.5,
-            "volumeShares": 9443085,
+            "volumeShares": 0,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -73530,7 +75706,7 @@
             "high": 25.049999237060547,
             "low": 24.700000762939453,
             "close": 24.950000762939453,
-            "volumeShares": 10441554,
+            "volumeShares": 0,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -75930,7 +78106,7 @@
             "date": "2026-12-16 09:20",
             "from": "2026-12-16 09:20",
             "to": "2026-12-16 09:25",
-            "open": 19.850000381469727,
+            "open": 19.899999618530273,
             "high": 19.899999618530273,
             "low": 19.649999618530273,
             "close": 19.649999618530273,
@@ -76531,7 +78707,7 @@
             "date": "2026-12-17 09:25",
             "from": "2026-12-17 09:25",
             "to": "2026-12-17 09:30",
-            "open": 23.200000762939453,
+            "open": 23.149999618530273,
             "high": 23.200000762939453,
             "low": 23.049999237060547,
             "close": 23.100000381469727,
@@ -76579,7 +78755,7 @@
             "high": 23.149999618530273,
             "low": 23,
             "close": 23.100000381469727,
-            "volumeShares": 2533305,
+            "volumeShares": 2535305,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -76590,7 +78766,7 @@
             "high": 23.149999618530273,
             "low": 23.049999237060547,
             "close": 23.100000381469727,
-            "volumeShares": 803314,
+            "volumeShares": 801314,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -76784,7 +78960,7 @@
             "date": "2026-12-17 11:20",
             "from": "2026-12-17 11:20",
             "to": "2026-12-17 11:25",
-            "open": 22.950000762939453,
+            "open": 23,
             "high": 23,
             "low": 22.899999618530273,
             "close": 22.899999618530273,
@@ -77070,7 +79246,7 @@
             "high": 23.799999237060547,
             "low": 23.25,
             "close": 23.299999237060547,
-            "volumeShares": 12547305,
+            "volumeShares": 0,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -77432,8 +79608,8 @@
             "open": 22.549999237060547,
             "high": 22.549999237060547,
             "low": 22.299999237060547,
-            "close": 22.350000381469727,
-            "volumeShares": 1457570,
+            "close": 22.299999237060547,
+            "volumeShares": 1458570,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -77444,7 +79620,7 @@
             "high": 22.399999618530273,
             "low": 22.299999237060547,
             "close": 22.399999618530273,
-            "volumeShares": 1200226,
+            "volumeShares": 1199226,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -78250,7 +80426,7 @@
             "high": 22.5,
             "low": 22.200000762939453,
             "close": 22.350000381469727,
-            "volumeShares": 0,
+            "volumeShares": 6188775,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -79690,7 +81866,7 @@
             "date": "2026-12-24 11:00",
             "from": "2026-12-24 11:00",
             "to": "2026-12-24 11:05",
-            "open": 21.149999618530273,
+            "open": 21.100000381469727,
             "high": 21.200000762939453,
             "low": 21.049999237060547,
             "close": 21.100000381469727,
@@ -80493,7 +82669,7 @@
             "high": 20.899999618530273,
             "low": 20.799999237060547,
             "close": 20.799999237060547,
-            "volumeShares": 222045,
+            "volumeShares": 219045,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -80504,7 +82680,7 @@
             "high": 20.850000381469727,
             "low": 20.799999237060547,
             "close": 20.799999237060547,
-            "volumeShares": 398881,
+            "volumeShares": 401881,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
           },
           {
@@ -80601,6 +82777,601 @@
             "to": "2026-12-28 13:30",
             "missing": true,
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 09:05",
+            "open": 21.049999237060547,
+            "high": 21.149999618530273,
+            "low": 20.799999237060547,
+            "close": 20.850000381469727,
+            "volumeShares": 0,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:05",
+            "from": "2026-12-29 09:05",
+            "to": "2026-12-29 09:10",
+            "open": 20.850000381469727,
+            "high": 21,
+            "low": 20.799999237060547,
+            "close": 21,
+            "volumeShares": 1478693,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:10",
+            "from": "2026-12-29 09:10",
+            "to": "2026-12-29 09:15",
+            "open": 20.950000762939453,
+            "high": 21.200000762939453,
+            "low": 20.950000762939453,
+            "close": 21.100000381469727,
+            "volumeShares": 3546343,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:15",
+            "from": "2026-12-29 09:15",
+            "to": "2026-12-29 09:20",
+            "open": 21.100000381469727,
+            "high": 21.299999237060547,
+            "low": 21.100000381469727,
+            "close": 21.200000762939453,
+            "volumeShares": 3423435,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:20",
+            "from": "2026-12-29 09:20",
+            "to": "2026-12-29 09:25",
+            "open": 21.200000762939453,
+            "high": 21.399999618530273,
+            "low": 21.149999618530273,
+            "close": 21.350000381469727,
+            "volumeShares": 2532268,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:25",
+            "from": "2026-12-29 09:25",
+            "to": "2026-12-29 09:30",
+            "open": 21.399999618530273,
+            "high": 21.399999618530273,
+            "low": 21.25,
+            "close": 21.25,
+            "volumeShares": 968174,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:30",
+            "from": "2026-12-29 09:30",
+            "to": "2026-12-29 09:35",
+            "open": 21.25,
+            "high": 21.299999237060547,
+            "low": 21.200000762939453,
+            "close": 21.25,
+            "volumeShares": 623975,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:35",
+            "from": "2026-12-29 09:35",
+            "to": "2026-12-29 09:40",
+            "open": 21.25,
+            "high": 21.299999237060547,
+            "low": 21.100000381469727,
+            "close": 21.100000381469727,
+            "volumeShares": 1164707,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:40",
+            "from": "2026-12-29 09:40",
+            "to": "2026-12-29 09:45",
+            "open": 21.100000381469727,
+            "high": 21.25,
+            "low": 21.049999237060547,
+            "close": 21.149999618530273,
+            "volumeShares": 1580929,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:45",
+            "from": "2026-12-29 09:45",
+            "to": "2026-12-29 09:50",
+            "open": 21.200000762939453,
+            "high": 21.25,
+            "low": 21.149999618530273,
+            "close": 21.200000762939453,
+            "volumeShares": 385788,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:50",
+            "from": "2026-12-29 09:50",
+            "to": "2026-12-29 09:55",
+            "open": 21.200000762939453,
+            "high": 21.399999618530273,
+            "low": 21.200000762939453,
+            "close": 21.299999237060547,
+            "volumeShares": 2178945,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 09:55",
+            "from": "2026-12-29 09:55",
+            "to": "2026-12-29 10:00",
+            "open": 21.299999237060547,
+            "high": 21.350000381469727,
+            "low": 21.25,
+            "close": 21.299999237060547,
+            "volumeShares": 423682,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 10:05",
+            "open": 21.299999237060547,
+            "high": 21.350000381469727,
+            "low": 21.200000762939453,
+            "close": 21.25,
+            "volumeShares": 458537,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:05",
+            "from": "2026-12-29 10:05",
+            "to": "2026-12-29 10:10",
+            "open": 21.25,
+            "high": 21.25,
+            "low": 21.200000762939453,
+            "close": 21.200000762939453,
+            "volumeShares": 264286,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:10",
+            "from": "2026-12-29 10:10",
+            "to": "2026-12-29 10:15",
+            "open": 21.200000762939453,
+            "high": 21.25,
+            "low": 21.100000381469727,
+            "close": 21.149999618530273,
+            "volumeShares": 479646,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:15",
+            "from": "2026-12-29 10:15",
+            "to": "2026-12-29 10:20",
+            "open": 21.149999618530273,
+            "high": 21.25,
+            "low": 21.149999618530273,
+            "close": 21.200000762939453,
+            "volumeShares": 243271,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:20",
+            "from": "2026-12-29 10:20",
+            "to": "2026-12-29 10:25",
+            "open": 21.200000762939453,
+            "high": 21.25,
+            "low": 21.200000762939453,
+            "close": 21.25,
+            "volumeShares": 209775,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:25",
+            "from": "2026-12-29 10:25",
+            "to": "2026-12-29 10:30",
+            "open": 21.25,
+            "high": 21.299999237060547,
+            "low": 21.200000762939453,
+            "close": 21.299999237060547,
+            "volumeShares": 548197,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:30",
+            "from": "2026-12-29 10:30",
+            "to": "2026-12-29 10:35",
+            "open": 21.299999237060547,
+            "high": 21.299999237060547,
+            "low": 21.200000762939453,
+            "close": 21.25,
+            "volumeShares": 435592,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:35",
+            "from": "2026-12-29 10:35",
+            "to": "2026-12-29 10:40",
+            "open": 21.200000762939453,
+            "high": 21.299999237060547,
+            "low": 21.200000762939453,
+            "close": 21.25,
+            "volumeShares": 242595,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:40",
+            "from": "2026-12-29 10:40",
+            "to": "2026-12-29 10:45",
+            "open": 21.25,
+            "high": 21.350000381469727,
+            "low": 21.25,
+            "close": 21.350000381469727,
+            "volumeShares": 897959,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:45",
+            "from": "2026-12-29 10:45",
+            "to": "2026-12-29 10:50",
+            "open": 21.350000381469727,
+            "high": 21.350000381469727,
+            "low": 21.299999237060547,
+            "close": 21.299999237060547,
+            "volumeShares": 455636,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:50",
+            "from": "2026-12-29 10:50",
+            "to": "2026-12-29 10:55",
+            "open": 21.350000381469727,
+            "high": 21.399999618530273,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": 1223766,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 10:55",
+            "from": "2026-12-29 10:55",
+            "to": "2026-12-29 11:00",
+            "open": 21.350000381469727,
+            "high": 21.5,
+            "low": 21.299999237060547,
+            "close": 21.5,
+            "volumeShares": 2370221,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 11:05",
+            "open": 21.5,
+            "high": 21.5,
+            "low": 21.350000381469727,
+            "close": 21.5,
+            "volumeShares": 1402898,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:05",
+            "from": "2026-12-29 11:05",
+            "to": "2026-12-29 11:10",
+            "open": 21.450000762939453,
+            "high": 21.5,
+            "low": 21.399999618530273,
+            "close": 21.399999618530273,
+            "volumeShares": 268324,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:10",
+            "from": "2026-12-29 11:10",
+            "to": "2026-12-29 11:15",
+            "open": 21.399999618530273,
+            "high": 21.549999237060547,
+            "low": 21.350000381469727,
+            "close": 21.549999237060547,
+            "volumeShares": 2380819,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:15",
+            "from": "2026-12-29 11:15",
+            "to": "2026-12-29 11:20",
+            "open": 21.5,
+            "high": 21.549999237060547,
+            "low": 21.5,
+            "close": 21.5,
+            "volumeShares": 1294243,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:20",
+            "from": "2026-12-29 11:20",
+            "to": "2026-12-29 11:25",
+            "open": 21.5,
+            "high": 21.549999237060547,
+            "low": 21.450000762939453,
+            "close": 21.5,
+            "volumeShares": 750408,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:25",
+            "from": "2026-12-29 11:25",
+            "to": "2026-12-29 11:30",
+            "open": 21.549999237060547,
+            "high": 21.549999237060547,
+            "low": 21.399999618530273,
+            "close": 21.450000762939453,
+            "volumeShares": 429920,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:30",
+            "from": "2026-12-29 11:30",
+            "to": "2026-12-29 11:35",
+            "open": 21.450000762939453,
+            "high": 21.450000762939453,
+            "low": 21.399999618530273,
+            "close": 21.399999618530273,
+            "volumeShares": 286386,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:35",
+            "from": "2026-12-29 11:35",
+            "to": "2026-12-29 11:40",
+            "open": 21.399999618530273,
+            "high": 21.450000762939453,
+            "low": 21.350000381469727,
+            "close": 21.399999618530273,
+            "volumeShares": 515316,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:40",
+            "from": "2026-12-29 11:40",
+            "to": "2026-12-29 11:45",
+            "open": 21.399999618530273,
+            "high": 21.450000762939453,
+            "low": 21.350000381469727,
+            "close": 21.399999618530273,
+            "volumeShares": 300160,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:45",
+            "from": "2026-12-29 11:45",
+            "to": "2026-12-29 11:50",
+            "open": 21.399999618530273,
+            "high": 21.450000762939453,
+            "low": 21.350000381469727,
+            "close": 21.350000381469727,
+            "volumeShares": 244730,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:50",
+            "from": "2026-12-29 11:50",
+            "to": "2026-12-29 11:55",
+            "open": 21.399999618530273,
+            "high": 21.399999618530273,
+            "low": 21.350000381469727,
+            "close": 21.399999618530273,
+            "volumeShares": 172386,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 11:55",
+            "from": "2026-12-29 11:55",
+            "to": "2026-12-29 12:00",
+            "open": 21.399999618530273,
+            "high": 21.399999618530273,
+            "low": 21.299999237060547,
+            "close": 21.299999237060547,
+            "volumeShares": 153378,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 12:05",
+            "open": 21.299999237060547,
+            "high": 21.350000381469727,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": 176858,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:05",
+            "from": "2026-12-29 12:05",
+            "to": "2026-12-29 12:10",
+            "open": 21.350000381469727,
+            "high": 21.350000381469727,
+            "low": 21.299999237060547,
+            "close": 21.299999237060547,
+            "volumeShares": 178625,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:10",
+            "from": "2026-12-29 12:10",
+            "to": "2026-12-29 12:15",
+            "open": 21.299999237060547,
+            "high": 21.350000381469727,
+            "low": 21.25,
+            "close": 21.299999237060547,
+            "volumeShares": 417136,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:15",
+            "from": "2026-12-29 12:15",
+            "to": "2026-12-29 12:20",
+            "open": 21.299999237060547,
+            "high": 21.299999237060547,
+            "low": 21.25,
+            "close": 21.25,
+            "volumeShares": 306861,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:20",
+            "from": "2026-12-29 12:20",
+            "to": "2026-12-29 12:25",
+            "open": 21.25,
+            "high": 21.299999237060547,
+            "low": 21.25,
+            "close": 21.299999237060547,
+            "volumeShares": 223051,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:25",
+            "from": "2026-12-29 12:25",
+            "to": "2026-12-29 12:30",
+            "open": 21.299999237060547,
+            "high": 21.299999237060547,
+            "low": 21.25,
+            "close": 21.299999237060547,
+            "volumeShares": 422599,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:30",
+            "from": "2026-12-29 12:30",
+            "to": "2026-12-29 12:35",
+            "open": 21.299999237060547,
+            "high": 21.299999237060547,
+            "low": 21.200000762939453,
+            "close": 21.25,
+            "volumeShares": 861970,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:35",
+            "from": "2026-12-29 12:35",
+            "to": "2026-12-29 12:40",
+            "open": 21.25,
+            "high": 21.25,
+            "low": 21.149999618530273,
+            "close": 21.200000762939453,
+            "volumeShares": 779400,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:40",
+            "from": "2026-12-29 12:40",
+            "to": "2026-12-29 12:45",
+            "open": 21.200000762939453,
+            "high": 21.299999237060547,
+            "low": 21.200000762939453,
+            "close": 21.25,
+            "volumeShares": 382819,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:45",
+            "from": "2026-12-29 12:45",
+            "to": "2026-12-29 12:50",
+            "open": 21.299999237060547,
+            "high": 21.350000381469727,
+            "low": 21.25,
+            "close": 21.299999237060547,
+            "volumeShares": 944378,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:50",
+            "from": "2026-12-29 12:50",
+            "to": "2026-12-29 12:55",
+            "open": 21.350000381469727,
+            "high": 21.350000381469727,
+            "low": 21.25,
+            "close": 21.350000381469727,
+            "volumeShares": 708603,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 12:55",
+            "from": "2026-12-29 12:55",
+            "to": "2026-12-29 13:00",
+            "open": 21.299999237060547,
+            "high": 21.399999618530273,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": 1075719,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:05",
+            "open": 21.350000381469727,
+            "high": 21.350000381469727,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": 344637,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:05",
+            "from": "2026-12-29 13:05",
+            "to": "2026-12-29 13:10",
+            "open": 21.350000381469727,
+            "high": 21.350000381469727,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": 310665,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:10",
+            "from": "2026-12-29 13:10",
+            "to": "2026-12-29 13:15",
+            "open": 21.350000381469727,
+            "high": 21.350000381469727,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": 685787,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:15",
+            "from": "2026-12-29 13:15",
+            "to": "2026-12-29 13:20",
+            "open": 21.299999237060547,
+            "high": 21.399999618530273,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": 2080649,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:20",
+            "from": "2026-12-29 13:20",
+            "to": "2026-12-29 13:25",
+            "open": 21.350000381469727,
+            "high": 21.399999618530273,
+            "low": 21.299999237060547,
+            "close": 21.399999618530273,
+            "volumeShares": 1674003,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
+          },
+          {
+            "date": "2026-12-29 13:25",
+            "from": "2026-12-29 13:25",
+            "to": "2026-12-29 13:30",
+            "open": 21.399999618530273,
+            "high": 21.399999618530273,
+            "low": 21.350000381469727,
+            "close": 21.350000381469727,
+            "volumeShares": null,
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "closingAuctionMerged": true
           }
         ],
         "15m": [
@@ -80825,7 +83596,7 @@
             "high": 26.649999618530273,
             "low": 26.25,
             "close": 26.450000762939453,
-            "volumeShares": 7427808
+            "volumeShares": 17443808
           },
           {
             "date": "2026-12-01 09:15",
@@ -81458,7 +84229,7 @@
             "high": 27.25,
             "low": 26.25,
             "close": 26.299999237060547,
-            "volumeShares": 11353949
+            "volumeShares": 22103949
           },
           {
             "date": "2026-12-04 09:15",
@@ -81550,7 +84321,7 @@
             "to": "2026-12-04 11:15",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 26.149999618530273,
+            "open": 26.200000762939453,
             "high": 26.299999237060547,
             "low": 26.149999618530273,
             "close": 26.299999237060547,
@@ -81880,7 +84651,7 @@
             "high": 25.049999237060547,
             "low": 24.149999618530273,
             "close": 24.950000762939453,
-            "volumeShares": 19861440
+            "volumeShares": 10418355
           },
           {
             "date": "2026-12-08 09:15",
@@ -82302,7 +85073,7 @@
             "high": 25.049999237060547,
             "low": 24.700000762939453,
             "close": 24.799999237060547,
-            "volumeShares": 17289022
+            "volumeShares": 6847468
           },
           {
             "date": "2026-12-10 09:15",
@@ -83568,7 +86339,7 @@
             "high": 23.799999237060547,
             "low": 22.899999618530273,
             "close": 23.049999237060547,
-            "volumeShares": 25188035
+            "volumeShares": 12640730
           },
           {
             "date": "2026-12-18 09:15",
@@ -83990,7 +86761,7 @@
             "high": 22.600000381469727,
             "low": 22.200000762939453,
             "close": 22.549999237060547,
-            "volumeShares": 4494458
+            "volumeShares": 10683233
           },
           {
             "date": "2026-12-22 09:15",
@@ -84504,7 +87275,7 @@
             "to": "2026-12-24 11:15",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 21.149999618530273,
+            "open": 21.100000381469727,
             "high": 21.200000762939453,
             "low": 21,
             "close": 21.100000381469727,
@@ -84823,6 +87594,223 @@
             "to": "2026-12-28 13:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
             "missing": true
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 09:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.049999237060547,
+            "high": 21.200000762939453,
+            "low": 20.799999237060547,
+            "close": 21.100000381469727,
+            "volumeShares": 5025036
+          },
+          {
+            "date": "2026-12-29 09:15",
+            "from": "2026-12-29 09:15",
+            "to": "2026-12-29 09:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.100000381469727,
+            "high": 21.399999618530273,
+            "low": 21.100000381469727,
+            "close": 21.25,
+            "volumeShares": 6923877
+          },
+          {
+            "date": "2026-12-29 09:30",
+            "from": "2026-12-29 09:30",
+            "to": "2026-12-29 09:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.25,
+            "high": 21.299999237060547,
+            "low": 21.049999237060547,
+            "close": 21.149999618530273,
+            "volumeShares": 3369611
+          },
+          {
+            "date": "2026-12-29 09:45",
+            "from": "2026-12-29 09:45",
+            "to": "2026-12-29 10:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.200000762939453,
+            "high": 21.399999618530273,
+            "low": 21.149999618530273,
+            "close": 21.299999237060547,
+            "volumeShares": 2988415
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 10:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.350000381469727,
+            "low": 21.100000381469727,
+            "close": 21.149999618530273,
+            "volumeShares": 1202469
+          },
+          {
+            "date": "2026-12-29 10:15",
+            "from": "2026-12-29 10:15",
+            "to": "2026-12-29 10:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.149999618530273,
+            "high": 21.299999237060547,
+            "low": 21.149999618530273,
+            "close": 21.299999237060547,
+            "volumeShares": 1001243
+          },
+          {
+            "date": "2026-12-29 10:30",
+            "from": "2026-12-29 10:30",
+            "to": "2026-12-29 10:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.350000381469727,
+            "low": 21.200000762939453,
+            "close": 21.350000381469727,
+            "volumeShares": 1576146
+          },
+          {
+            "date": "2026-12-29 10:45",
+            "from": "2026-12-29 10:45",
+            "to": "2026-12-29 11:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.350000381469727,
+            "high": 21.5,
+            "low": 21.299999237060547,
+            "close": 21.5,
+            "volumeShares": 4049623
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 11:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.5,
+            "high": 21.549999237060547,
+            "low": 21.350000381469727,
+            "close": 21.549999237060547,
+            "volumeShares": 4052041
+          },
+          {
+            "date": "2026-12-29 11:15",
+            "from": "2026-12-29 11:15",
+            "to": "2026-12-29 11:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.5,
+            "high": 21.549999237060547,
+            "low": 21.399999618530273,
+            "close": 21.450000762939453,
+            "volumeShares": 2474571
+          },
+          {
+            "date": "2026-12-29 11:30",
+            "from": "2026-12-29 11:30",
+            "to": "2026-12-29 11:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.450000762939453,
+            "high": 21.450000762939453,
+            "low": 21.350000381469727,
+            "close": 21.399999618530273,
+            "volumeShares": 1101862
+          },
+          {
+            "date": "2026-12-29 11:45",
+            "from": "2026-12-29 11:45",
+            "to": "2026-12-29 12:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.399999618530273,
+            "high": 21.450000762939453,
+            "low": 21.299999237060547,
+            "close": 21.299999237060547,
+            "volumeShares": 570494
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 12:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.350000381469727,
+            "low": 21.25,
+            "close": 21.299999237060547,
+            "volumeShares": 772619
+          },
+          {
+            "date": "2026-12-29 12:15",
+            "from": "2026-12-29 12:15",
+            "to": "2026-12-29 12:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.299999237060547,
+            "low": 21.25,
+            "close": 21.299999237060547,
+            "volumeShares": 952511
+          },
+          {
+            "date": "2026-12-29 12:30",
+            "from": "2026-12-29 12:30",
+            "to": "2026-12-29 12:45",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.299999237060547,
+            "low": 21.149999618530273,
+            "close": 21.25,
+            "volumeShares": 2024189
+          },
+          {
+            "date": "2026-12-29 12:45",
+            "from": "2026-12-29 12:45",
+            "to": "2026-12-29 13:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.399999618530273,
+            "low": 21.25,
+            "close": 21.350000381469727,
+            "volumeShares": 2728700
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:15",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.350000381469727,
+            "high": 21.350000381469727,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": 1341089
+          },
+          {
+            "date": "2026-12-29 13:15",
+            "from": "2026-12-29 13:15",
+            "to": "2026-12-29 13:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "closingAuctionMerged": true,
+            "open": 21.299999237060547,
+            "high": 21.399999618530273,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": null
           }
         ],
         "30m": [
@@ -84939,7 +87927,7 @@
             "high": 26.75,
             "low": 26.25,
             "close": 26.75,
-            "volumeShares": 19387036
+            "volumeShares": 29403036
           },
           {
             "date": "2026-12-01 09:30",
@@ -85248,7 +88236,7 @@
             "high": 27.25,
             "low": 26,
             "close": 26.399999618530273,
-            "volumeShares": 23510958
+            "volumeShares": 34260958
           },
           {
             "date": "2026-12-04 09:30",
@@ -85292,7 +88280,7 @@
             "to": "2026-12-04 11:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 26.149999618530273,
+            "open": 26.200000762939453,
             "high": 26.299999237060547,
             "low": 26,
             "close": 26.049999237060547,
@@ -85454,7 +88442,7 @@
             "high": 25.100000381469727,
             "low": 24.149999618530273,
             "close": 25,
-            "volumeShares": 28849391
+            "volumeShares": 19406306
           },
           {
             "date": "2026-12-08 09:30",
@@ -85660,7 +88648,7 @@
             "high": 25.049999237060547,
             "low": 24.600000381469727,
             "close": 24.649999618530273,
-            "volumeShares": 22705848
+            "volumeShares": 12264294
           },
           {
             "date": "2026-12-10 09:30",
@@ -86278,7 +89266,7 @@
             "high": 23.799999237060547,
             "low": 22.799999237060547,
             "close": 23,
-            "volumeShares": 33573065
+            "volumeShares": 21025760
           },
           {
             "date": "2026-12-18 09:30",
@@ -86484,7 +89472,7 @@
             "high": 22.75,
             "low": 22.200000762939453,
             "close": 22.75,
-            "volumeShares": 8327922
+            "volumeShares": 14516697
           },
           {
             "date": "2026-12-22 09:30",
@@ -86734,7 +89722,7 @@
             "to": "2026-12-24 11:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 21.149999618530273,
+            "open": 21.100000381469727,
             "high": 21.200000762939453,
             "low": 20.950000762939453,
             "close": 20.950000762939453,
@@ -86885,6 +89873,115 @@
             "to": "2026-12-28 13:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
             "missing": true
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 09:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.049999237060547,
+            "high": 21.399999618530273,
+            "low": 20.799999237060547,
+            "close": 21.25,
+            "volumeShares": 11948913
+          },
+          {
+            "date": "2026-12-29 09:30",
+            "from": "2026-12-29 09:30",
+            "to": "2026-12-29 10:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.25,
+            "high": 21.399999618530273,
+            "low": 21.049999237060547,
+            "close": 21.299999237060547,
+            "volumeShares": 6358026
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 10:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.350000381469727,
+            "low": 21.100000381469727,
+            "close": 21.299999237060547,
+            "volumeShares": 2203712
+          },
+          {
+            "date": "2026-12-29 10:30",
+            "from": "2026-12-29 10:30",
+            "to": "2026-12-29 11:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.5,
+            "low": 21.200000762939453,
+            "close": 21.5,
+            "volumeShares": 5625769
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 11:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.5,
+            "high": 21.549999237060547,
+            "low": 21.350000381469727,
+            "close": 21.450000762939453,
+            "volumeShares": 6526612
+          },
+          {
+            "date": "2026-12-29 11:30",
+            "from": "2026-12-29 11:30",
+            "to": "2026-12-29 12:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.450000762939453,
+            "high": 21.450000762939453,
+            "low": 21.299999237060547,
+            "close": 21.299999237060547,
+            "volumeShares": 1672356
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 12:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.350000381469727,
+            "low": 21.25,
+            "close": 21.299999237060547,
+            "volumeShares": 1725130
+          },
+          {
+            "date": "2026-12-29 12:30",
+            "from": "2026-12-29 12:30",
+            "to": "2026-12-29 13:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.399999618530273,
+            "low": 21.149999618530273,
+            "close": 21.350000381469727,
+            "volumeShares": 4752889
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "closingAuctionMerged": true,
+            "open": 21.350000381469727,
+            "high": 21.399999618530273,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": null
           }
         ],
         "60m": [
@@ -86953,7 +90050,7 @@
             "high": 26.799999237060547,
             "low": 26.25,
             "close": 26.700000762939453,
-            "volumeShares": 35318754
+            "volumeShares": 45334754
           },
           {
             "date": "2026-12-01 10:00",
@@ -87118,7 +90215,7 @@
             "high": 27.25,
             "low": 26,
             "close": 26.5,
-            "volumeShares": 30081848
+            "volumeShares": 40831848
           },
           {
             "date": "2026-12-04 10:00",
@@ -87138,7 +90235,7 @@
             "to": "2026-12-04 12:00",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 26.149999618530273,
+            "open": 26.200000762939453,
             "high": 26.299999237060547,
             "low": 25.950000762939453,
             "close": 25.950000762939453,
@@ -87228,7 +90325,7 @@
             "high": 25.100000381469727,
             "low": 24.149999618530273,
             "close": 25.049999237060547,
-            "volumeShares": 37008690
+            "volumeShares": 27565605
           },
           {
             "date": "2026-12-08 10:00",
@@ -87338,7 +90435,7 @@
             "high": 25.049999237060547,
             "low": 24.25,
             "close": 24.5,
-            "volumeShares": 34683636
+            "volumeShares": 24242082
           },
           {
             "date": "2026-12-10 10:00",
@@ -87668,7 +90765,7 @@
             "high": 23.799999237060547,
             "low": 22.799999237060547,
             "close": 23.200000762939453,
-            "volumeShares": 42621877
+            "volumeShares": 30074572
           },
           {
             "date": "2026-12-18 10:00",
@@ -87778,7 +90875,7 @@
             "high": 22.950000762939453,
             "low": 22.200000762939453,
             "close": 22.75,
-            "volumeShares": 18357906
+            "volumeShares": 24546681
           },
           {
             "date": "2026-12-22 10:00",
@@ -87908,7 +91005,7 @@
             "to": "2026-12-24 12:00",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
             "missing": false,
-            "open": 21.149999618530273,
+            "open": 21.100000381469727,
             "high": 21.200000762939453,
             "low": 20.850000381469727,
             "close": 20.850000381469727,
@@ -87987,38 +91084,99 @@
             "to": "2026-12-28 13:30",
             "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
             "missing": true
+          },
+          {
+            "date": "2026-12-29 09:00",
+            "from": "2026-12-29 09:00",
+            "to": "2026-12-29 10:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.049999237060547,
+            "high": 21.399999618530273,
+            "low": 20.799999237060547,
+            "close": 21.299999237060547,
+            "volumeShares": 18306939
+          },
+          {
+            "date": "2026-12-29 10:00",
+            "from": "2026-12-29 10:00",
+            "to": "2026-12-29 11:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.5,
+            "low": 21.100000381469727,
+            "close": 21.5,
+            "volumeShares": 7829481
+          },
+          {
+            "date": "2026-12-29 11:00",
+            "from": "2026-12-29 11:00",
+            "to": "2026-12-29 12:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.5,
+            "high": 21.549999237060547,
+            "low": 21.299999237060547,
+            "close": 21.299999237060547,
+            "volumeShares": 8198968
+          },
+          {
+            "date": "2026-12-29 12:00",
+            "from": "2026-12-29 12:00",
+            "to": "2026-12-29 13:00",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "open": 21.299999237060547,
+            "high": 21.399999618530273,
+            "low": 21.149999618530273,
+            "close": 21.350000381469727,
+            "volumeShares": 6478019
+          },
+          {
+            "date": "2026-12-29 13:00",
+            "from": "2026-12-29 13:00",
+            "to": "2026-12-29 13:30",
+            "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo",
+            "missing": false,
+            "closingAuctionMerged": true,
+            "open": 21.350000381469727,
+            "high": 21.399999618530273,
+            "low": 21.299999237060547,
+            "close": 21.350000381469727,
+            "volumeShares": null
           }
         ]
       },
       "intradayMetaByInterval": {
         "5m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.648Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.452Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
           "missingBars": 20,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
         },
         "15m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.648Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.452Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
           "missingBars": 20,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
         },
         "30m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.648Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.452Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
           "missingBars": 20,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
         },
         "60m": {
-          "checkedAt": "2026-12-28T13:47:10.215Z",
-          "fetchedAt": "2026-12-28T13:47:10.648Z",
-          "lastCompletedAt": "2026-12-28 13:30",
+          "checkedAt": "2026-12-29T07:48:33.156Z",
+          "fetchedAt": "2026-12-29T07:48:33.452Z",
+          "lastCompletedAt": "2026-12-29 13:30",
           "delayMinutes": 20,
           "missingBars": 20,
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/2409.TW?interval=5m&range=1mo"
